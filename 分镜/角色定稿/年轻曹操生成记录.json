@@ -1,0 +1,11 @@
+{
+  "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/年轻曹操锚图_v1.jpg",
+  "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-a1fe41fc-24ac-46d3-a82a-30c9b8178689.jpg",
+  "prompt": "Use case: illustration-story. Asset type: ONE continuity portrait of YOUNG Cao Cao for rainy Luoyang flashback. Image1 only final Chinese2D rendering; image2 original YOUNG Cao sprite costume; image3 older Cao TOP LEFT face identity to age back15years. Single9:16 head-to-waist, no grid/text. Late20s adult Chinese man, broader jaw/narrow eyes related to older Cao, clean-shaven or tiny mustache shadow, not long beard. Preserve young original small tall crown/gold side ornament, GOLD chest/shoulder armor and WHITE wide sleeves and flowing robe, darkbelt. Not older purpleblack attire. Calm, grayblue simplebackdrop, same fine illustrated linework and detailed metal/cloth. No photo/3D/text, not Liu Bei.",
+  "referenced_image_paths": [
+    "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+    "/Users/arthurwang/Desktop/threekindom/Asset/人物/曹操年轻时候.jpg",
+    "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/曹夏郭纪锚图_定稿.jpg"
+  ],
+  "generator": "内置 ImageGen"
+}

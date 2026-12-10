@@ -1,0 +1,1172 @@
+{
+  "checked_at": "2026-10-13T20:43:26",
+  "expected_narrative_shots": 328,
+  "expected_selected_pages": 90,
+  "actual_narrative_shots": 328,
+  "actual_selected_pages": 90,
+  "complete_episodes": 16,
+  "all_complete": true,
+  "limits": [
+    "PNG头、尺寸、文件路径、提示词与参考路径、镜头覆盖校验；不代替人工逐镜视觉复核。",
+    "计划时间码不代表正式动画或正式配音实测。",
+    "16个实机片尾待真实录屏，不纳入328剧情镜头。"
+  ],
+  "episodes": [
+    {
+      "episode": 1,
+      "title": "你为何叫我陶商？",
+      "status": "已完成",
+      "expected_shots": 20,
+      "actual_shots": 20,
+      "selected_pages": 5,
+      "valid_pages": 5,
+      "missing_shots": [],
+      "duplicate_shots": [],
+      "errors": [],
+      "warnings": [],
+      "pages": [
+        {
+          "page": 1,
+          "first": 1,
+          "last": 4,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第01集/第01页_01-01至01-04_v3.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 3,
+          "errors": []
+        },
+        {
+          "page": 2,
+          "first": 5,
+          "last": 8,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第01集/第02页_01-05至01-08_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 3,
+          "first": 9,
+          "last": 12,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第01集/第03页_01-09至01-12_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 4,
+          "first": 13,
+          "last": 16,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第01集/第04页_01-13至01-16_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 5,
+          "first": 17,
+          "last": 20,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第01集/第05页_01-17至01-20_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        }
+      ],
+      "real_game_cta": "待真实录屏；不使用AI生成界面"
+    },
+    {
+      "episode": 2,
+      "title": "徐州富庶，府库却空了",
+      "status": "已完成",
+      "expected_shots": 19,
+      "actual_shots": 19,
+      "selected_pages": 5,
+      "valid_pages": 5,
+      "missing_shots": [],
+      "duplicate_shots": [],
+      "errors": [],
+      "warnings": [],
+      "pages": [
+        {
+          "page": 1,
+          "first": 1,
+          "last": 4,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第02集/第01页_02-01至02-04_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 2,
+          "first": 5,
+          "last": 8,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第02集/第02页_02-05至02-08_v2.jpg",
+          "width": 941,
+          "height": 1671,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 3,
+          "first": 9,
+          "last": 12,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第02集/第03页_02-09至02-12_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 4,
+          "first": 13,
+          "last": 16,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第02集/第04页_02-13至02-16_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 5,
+          "first": 17,
+          "last": 19,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第02集/第05页_02-17至02-19_v3.jpg",
+          "width": 1630,
+          "height": 965,
+          "version": 3,
+          "errors": []
+        }
+      ],
+      "real_game_cta": "待真实录屏；不使用AI生成界面"
+    },
+    {
+      "episode": 3,
+      "title": "一船粮，换一面旗",
+      "status": "已完成",
+      "expected_shots": 21,
+      "actual_shots": 21,
+      "selected_pages": 6,
+      "valid_pages": 6,
+      "missing_shots": [],
+      "duplicate_shots": [],
+      "errors": [],
+      "warnings": [],
+      "pages": [
+        {
+          "page": 1,
+          "first": 1,
+          "last": 4,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第03集/第01页_03-01至03-04_v3.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 3,
+          "errors": []
+        },
+        {
+          "page": 2,
+          "first": 5,
+          "last": 8,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第03集/第02页_03-05至03-08_v3.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 3,
+          "errors": []
+        },
+        {
+          "page": 3,
+          "first": 9,
+          "last": 12,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第03集/第03页_03-09至03-12_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 4,
+          "first": 13,
+          "last": 16,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第03集/第04页_03-13至03-16_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 5,
+          "first": 17,
+          "last": 20,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第03集/第05页_03-17至03-20_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 6,
+          "first": 21,
+          "last": 21,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第03集/第06页_03-21_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        }
+      ],
+      "real_game_cta": "待真实录屏；不使用AI生成界面"
+    },
+    {
+      "episode": 4,
+      "title": "粮到了，谁能吃？",
+      "status": "已完成",
+      "expected_shots": 20,
+      "actual_shots": 20,
+      "selected_pages": 5,
+      "valid_pages": 5,
+      "missing_shots": [],
+      "duplicate_shots": [],
+      "errors": [],
+      "warnings": [],
+      "pages": [
+        {
+          "page": 1,
+          "first": 1,
+          "last": 4,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第04集/第01页_04-01至04-04_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 2,
+          "first": 5,
+          "last": 8,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第04集/第02页_04-05至04-08_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 3,
+          "first": 9,
+          "last": 12,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第04集/第03页_04-09至04-12_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 4,
+          "first": 13,
+          "last": 16,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第04集/第04页_04-13至04-16_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 5,
+          "first": 17,
+          "last": 20,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第04集/第05页_04-17至04-20_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        }
+      ],
+      "real_game_cta": "待真实录屏；不使用AI生成界面"
+    },
+    {
+      "episode": 5,
+      "title": "敌人就在徐州",
+      "status": "已完成",
+      "expected_shots": 19,
+      "actual_shots": 19,
+      "selected_pages": 5,
+      "valid_pages": 5,
+      "missing_shots": [],
+      "duplicate_shots": [],
+      "errors": [],
+      "warnings": [],
+      "pages": [
+        {
+          "page": 1,
+          "first": 1,
+          "last": 4,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第05集/第01页_05-01至05-04_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 2,
+          "first": 5,
+          "last": 8,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第05集/第02页_05-05至05-08_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 3,
+          "first": 9,
+          "last": 12,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第05集/第03页_05-09至05-12_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 4,
+          "first": 13,
+          "last": 16,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第05集/第04页_05-13至05-16_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 5,
+          "first": 17,
+          "last": 19,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第05集/第05页_05-17至05-19_v1.jpg",
+          "width": 1630,
+          "height": 965,
+          "version": 1,
+          "errors": []
+        }
+      ],
+      "real_game_cta": "待真实录屏；不使用AI生成界面"
+    },
+    {
+      "episode": 6,
+      "title": "我请了一头虎",
+      "status": "已完成",
+      "expected_shots": 20,
+      "actual_shots": 20,
+      "selected_pages": 5,
+      "valid_pages": 5,
+      "missing_shots": [],
+      "duplicate_shots": [],
+      "errors": [],
+      "warnings": [],
+      "pages": [
+        {
+          "page": 1,
+          "first": 1,
+          "last": 4,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第06集/第01页_06-01至06-04_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 2,
+          "first": 5,
+          "last": 8,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第06集/第02页_06-05至06-08_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 3,
+          "first": 9,
+          "last": 12,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第06集/第03页_06-09至06-12_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 4,
+          "first": 13,
+          "last": 16,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第06集/第04页_06-13至06-16_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 5,
+          "first": 17,
+          "last": 20,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第06集/第05页_06-17至06-20_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        }
+      ],
+      "real_game_cta": "待真实录屏；不使用AI生成界面"
+    },
+    {
+      "episode": 7,
+      "title": "仁政也会吃人吗？",
+      "status": "已完成",
+      "expected_shots": 21,
+      "actual_shots": 21,
+      "selected_pages": 6,
+      "valid_pages": 6,
+      "missing_shots": [],
+      "duplicate_shots": [],
+      "errors": [],
+      "warnings": [],
+      "pages": [
+        {
+          "page": 1,
+          "first": 1,
+          "last": 4,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第07集/第01页_07-01至07-04_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 2,
+          "first": 5,
+          "last": 8,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第07集/第02页_07-05至07-08_v1.jpg",
+          "width": 941,
+          "height": 1671,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 3,
+          "first": 9,
+          "last": 12,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第07集/第03页_07-09至07-12_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 4,
+          "first": 13,
+          "last": 16,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第07集/第04页_07-13至07-16_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 5,
+          "first": 17,
+          "last": 20,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第07集/第05页_07-17至07-20_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 6,
+          "first": 21,
+          "last": 21,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第07集/第06页_07-21_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        }
+      ],
+      "real_game_cta": "待真实录屏；不使用AI生成界面"
+    },
+    {
+      "episode": 8,
+      "title": "天子的官，曹操的仗",
+      "status": "已完成",
+      "expected_shots": 21,
+      "actual_shots": 21,
+      "selected_pages": 6,
+      "valid_pages": 6,
+      "missing_shots": [],
+      "duplicate_shots": [],
+      "errors": [],
+      "warnings": [],
+      "pages": [
+        {
+          "page": 1,
+          "first": 1,
+          "last": 4,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第08集/第01页_08-01至08-04_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 2,
+          "first": 5,
+          "last": 8,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第08集/第02页_08-05至08-08_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 3,
+          "first": 9,
+          "last": 12,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第08集/第03页_08-09至08-12_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 4,
+          "first": 13,
+          "last": 16,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第08集/第04页_08-13至08-16_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 5,
+          "first": 17,
+          "last": 20,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第08集/第05页_08-17至08-20_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 6,
+          "first": 21,
+          "last": 21,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第08集/第06页_08-21_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        }
+      ],
+      "real_game_cta": "待真实录屏；不使用AI生成界面"
+    },
+    {
+      "episode": 9,
+      "title": "援军不会来了",
+      "status": "已完成",
+      "expected_shots": 20,
+      "actual_shots": 20,
+      "selected_pages": 5,
+      "valid_pages": 5,
+      "missing_shots": [],
+      "duplicate_shots": [],
+      "errors": [],
+      "warnings": [],
+      "pages": [
+        {
+          "page": 1,
+          "first": 1,
+          "last": 4,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第09集/第01页_09-01至09-04_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 2,
+          "first": 5,
+          "last": 8,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第09集/第02页_09-05至09-08_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 3,
+          "first": 9,
+          "last": 12,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第09集/第03页_09-09至09-12_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 4,
+          "first": 13,
+          "last": 16,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第09集/第04页_09-13至09-16_v1.jpg",
+          "width": 941,
+          "height": 1671,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 5,
+          "first": 17,
+          "last": 20,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第09集/第05页_09-17至09-20_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        }
+      ],
+      "real_game_cta": "待真实录屏；不使用AI生成界面"
+    },
+    {
+      "episode": 10,
+      "title": "我把徐州交给张飞",
+      "status": "已完成",
+      "expected_shots": 21,
+      "actual_shots": 21,
+      "selected_pages": 6,
+      "valid_pages": 6,
+      "missing_shots": [],
+      "duplicate_shots": [],
+      "errors": [],
+      "warnings": [],
+      "pages": [
+        {
+          "page": 1,
+          "first": 1,
+          "last": 4,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第10集/第01页_10-01至10-04_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 2,
+          "first": 5,
+          "last": 8,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第10集/第02页_10-05至10-08_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 3,
+          "first": 9,
+          "last": 12,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第10集/第03页_10-09至10-12_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 4,
+          "first": 13,
+          "last": 16,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第10集/第04页_10-13至10-16_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 5,
+          "first": 17,
+          "last": 20,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第10集/第05页_10-17至10-20_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 6,
+          "first": 21,
+          "last": 21,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第10集/第06页_10-21_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        }
+      ],
+      "real_game_cta": "待真实录屏；不使用AI生成界面"
+    },
+    {
+      "episode": 11,
+      "title": "最后半块饼",
+      "status": "已完成",
+      "expected_shots": 21,
+      "actual_shots": 21,
+      "selected_pages": 6,
+      "valid_pages": 6,
+      "missing_shots": [],
+      "duplicate_shots": [],
+      "errors": [],
+      "warnings": [],
+      "pages": [
+        {
+          "page": 1,
+          "first": 1,
+          "last": 4,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第11集/第01页_11-01至11-04_v1.jpg",
+          "width": 941,
+          "height": 1671,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 2,
+          "first": 5,
+          "last": 8,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第11集/第02页_11-05至11-08_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 3,
+          "first": 9,
+          "last": 12,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第11集/第03页_11-09至11-12_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 4,
+          "first": 13,
+          "last": 16,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第11集/第04页_11-13至11-16_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 5,
+          "first": 17,
+          "last": 20,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第11集/第05页_11-17至11-20_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 6,
+          "first": 21,
+          "last": 21,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第11集/第06页_11-21_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        }
+      ],
+      "real_game_cta": "待真实录屏；不使用AI生成界面"
+    },
+    {
+      "episode": 12,
+      "title": "把世道劈出个仁字",
+      "status": "已完成",
+      "expected_shots": 21,
+      "actual_shots": 21,
+      "selected_pages": 6,
+      "valid_pages": 6,
+      "missing_shots": [],
+      "duplicate_shots": [],
+      "errors": [],
+      "warnings": [],
+      "pages": [
+        {
+          "page": 1,
+          "first": 1,
+          "last": 4,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第12集/第01页_12-01至12-04_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 2,
+          "first": 5,
+          "last": 8,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第12集/第02页_12-05至12-08_v1.jpg",
+          "width": 941,
+          "height": 1671,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 3,
+          "first": 9,
+          "last": 12,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第12集/第03页_12-09至12-12_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 4,
+          "first": 13,
+          "last": 16,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第12集/第04页_12-13至12-16_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 5,
+          "first": 17,
+          "last": 20,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第12集/第05页_12-17至12-20_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 6,
+          "first": 21,
+          "last": 21,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第12集/第06页_12-21_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        }
+      ],
+      "real_game_cta": "待真实录屏；不使用AI生成界面"
+    },
+    {
+      "episode": 13,
+      "title": "向仇人低头",
+      "status": "已完成",
+      "expected_shots": 21,
+      "actual_shots": 21,
+      "selected_pages": 6,
+      "valid_pages": 6,
+      "missing_shots": [],
+      "duplicate_shots": [],
+      "errors": [],
+      "warnings": [],
+      "pages": [
+        {
+          "page": 1,
+          "first": 1,
+          "last": 4,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第13集/第01页_13-01至13-04_v1.jpg",
+          "width": 941,
+          "height": 1671,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 2,
+          "first": 5,
+          "last": 8,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第13集/第02页_13-05至13-08_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 3,
+          "first": 9,
+          "last": 12,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第13集/第03页_13-09至13-12_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 4,
+          "first": 13,
+          "last": 16,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第13集/第04页_13-13至13-16_v2.jpg",
+          "width": 941,
+          "height": 1671,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 5,
+          "first": 17,
+          "last": 20,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第13集/第05页_13-17至13-20_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 6,
+          "first": 21,
+          "last": 21,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第13集/第06页_13-21至13-21_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        }
+      ],
+      "real_game_cta": "待真实录屏；不使用AI生成界面"
+    },
+    {
+      "episode": 14,
+      "title": "这一次，谁是棋子？",
+      "status": "已完成",
+      "expected_shots": 21,
+      "actual_shots": 21,
+      "selected_pages": 6,
+      "valid_pages": 6,
+      "missing_shots": [],
+      "duplicate_shots": [],
+      "errors": [],
+      "warnings": [],
+      "pages": [
+        {
+          "page": 1,
+          "first": 1,
+          "last": 4,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第14集/第01页_14-01至14-04_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 2,
+          "first": 5,
+          "last": 8,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第14集/第02页_14-05至14-08_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 3,
+          "first": 9,
+          "last": 12,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第14集/第03页_14-09至14-12_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 4,
+          "first": 13,
+          "last": 16,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第14集/第04页_14-13至14-16_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 5,
+          "first": 17,
+          "last": 20,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第14集/第05页_14-17至14-20_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 6,
+          "first": 21,
+          "last": 21,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第14集/第06页_14-21至14-21_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        }
+      ],
+      "real_game_cta": "待真实录屏；不使用AI生成界面"
+    },
+    {
+      "episode": 15,
+      "title": "天下英雄，只有两人",
+      "status": "已完成",
+      "expected_shots": 21,
+      "actual_shots": 21,
+      "selected_pages": 6,
+      "valid_pages": 6,
+      "missing_shots": [],
+      "duplicate_shots": [],
+      "errors": [],
+      "warnings": [],
+      "pages": [
+        {
+          "page": 1,
+          "first": 1,
+          "last": 4,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第01页_15-01至15-04_v3.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 3,
+          "errors": []
+        },
+        {
+          "page": 2,
+          "first": 5,
+          "last": 8,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第02页_15-05至15-08_v3.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 3,
+          "errors": []
+        },
+        {
+          "page": 3,
+          "first": 9,
+          "last": 12,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第03页_15-09至15-12_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 4,
+          "first": 13,
+          "last": 16,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第04页_15-13至15-16_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 5,
+          "first": 17,
+          "last": 20,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第05页_15-17至15-20_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 6,
+          "first": 21,
+          "last": 21,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第06页_15-21至15-21_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        }
+      ],
+      "real_game_cta": "待真实录屏；不使用AI生成界面"
+    },
+    {
+      "episode": 16,
+      "title": "金杯共饮，白刃不饶",
+      "status": "已完成",
+      "expected_shots": 21,
+      "actual_shots": 21,
+      "selected_pages": 6,
+      "valid_pages": 6,
+      "missing_shots": [],
+      "duplicate_shots": [],
+      "errors": [],
+      "warnings": [],
+      "pages": [
+        {
+          "page": 1,
+          "first": 1,
+          "last": 4,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第16集/第01页_16-01至16-04_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 2,
+          "first": 5,
+          "last": 8,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第16集/第02页_16-05至16-08_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        },
+        {
+          "page": 3,
+          "first": 9,
+          "last": 12,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第16集/第03页_16-09至16-12_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 4,
+          "first": 13,
+          "last": 16,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第16集/第04页_16-13至16-16_v2.jpg",
+          "width": 941,
+          "height": 1671,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 5,
+          "first": 17,
+          "last": 20,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第16集/第05页_16-17至16-20_v2.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 2,
+          "errors": []
+        },
+        {
+          "page": 6,
+          "first": 21,
+          "last": 21,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第16集/第06页_16-21至16-21_v1.jpg",
+          "width": 941,
+          "height": 1672,
+          "version": 1,
+          "errors": []
+        }
+      ],
+      "real_game_cta": "待真实录屏；不使用AI生成界面"
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "first_frame.jpg"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+      "type": "minimax",
+      "device": "default"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+    }
+  },
+  "4": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    }
+  },
+  "5": {
+    "class_type": "MiniMaxH3ImageToVideo",
+    "inputs": {
+      "clip": ["2", 0],
+      "vae": ["3", 0],
+      "first_frame": ["1", 0],
+      "prompt": "",
+      "width": 352,
+      "height": 608,
+      "length": 124
+    }
+  },
+  "6": {
+    "class_type": "BanZhang_VRAM_Cleaner",
+    "inputs": {
+      "卸载模型": true,
+      "清理缓存": true,
+      "入口": ["5", 1]
+    }
+  },
+  "7": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "minimax_h3_fl2va_pruned_w4a8_mixed.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "8": {
+    "class_type": "MiniMaxH3MemoryEfficientSageAttentionPatch",
+    "inputs": {
+      "model": ["7", 0]
+    }
+  },
+  "9": {
+    "class_type": "ModelAttentionBackend",
+    "inputs": {
+      "attention": "comfy kitchen attention",
+      "model": ["8", 0]
+    }
+  },
+  "10": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "lora_name": "TaoMate-H3-3step.safetensors",
+      "strength_model": 1.0,
+      "model": ["9", 0]
+    }
+  },
+  "11": {
+    "class_type": "BanZhang_H3MemoryOptimizer",
+    "inputs": {
+      "省显存档位": "② 轻度（省一点，画面完全不变）",
+      "前馈分块": 1,
+      "分块触发长度": 4096,
+      "注意力头分组": 1,
+      "省显存模式": "无损（前馈+注意力）",
+      "token分块大小": 4096,
+      "权重缓存预算": 4.0,
+      "模型": ["10", 0]
+    }
+  },
+  "12": {
+    "class_type": "MiniMaxH3SigmaShift",
+    "inputs": {
+      "shift_video": 12.0,
+      "shift_audio": 3.0,
+      "model": ["11", 0]
+    }
+  },
+  "13": {
+    "class_type": "BasicGuider",
+    "inputs": {
+      "model": ["12", 0],
+      "conditioning": ["5", 0]
+    }
+  },
+  "14": {
+    "class_type": "RandomNoise",
+    "inputs": {
+      "noise_seed": 42
+    }
+  },
+  "15": {
+    "class_type": "KSamplerSelect",
+    "inputs": {
+      "sampler_name": "res_multistep"
+    }
+  },
+  "16": {
+    "class_type": "BasicScheduler",
+    "inputs": {
+      "scheduler": "simple",
+      "steps": 8,
+      "denoise": 1.0,
+      "model": ["12", 0]
+    }
+  },
+  "17": {
+    "class_type": "SplitSigmas",
+    "inputs": {
+      "step": 6,
+      "sigmas": ["16", 0]
+    }
+  },
+  "18": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "noise": ["14", 0],
+      "guider": ["13", 0],
+      "sampler": ["15", 0],
+      "sigmas": ["17", 0],
+      "latent_image": ["6", 0]
+    }
+  },
+  "19": {
+    "class_type": "BanZhang_VRAM_Cleaner",
+    "inputs": {
+      "卸载模型": true,
+      "清理缓存": true,
+      "入口": ["18", 1]
+    }
+  },
+  "20": {
+    "class_type": "LTXVSeparateAVLatent",
+    "inputs": {
+      "av_latent": ["19", 0]
+    }
+  },
+  "21": {
+    "class_type": "MinimaxH3LatentUpscaler3D",
+    "inputs": {
+      "model_name": "minimax_h3_latent_upscaler_3d_fp16.safetensors",
+      "mode": "scale by multiplier",
+      "mode.scale": 1.5,
+      "align": 32,
+      "enable_temporal_chunking": true,
+      "force_unload": true,
+      "device": "cuda",
+      "precision": "fp16",
+      "latent": ["20", 0]
+    }
+  },
+  "22": {
+    "class_type": "LTXVConcatAVLatent",
+    "inputs": {
+      "video_latent": ["21", 0],
+      "audio_latent": ["20", 1]
+    }
+  },
+  "23": {
+    "class_type": "MMH3TemporalSplitParams",
+    "inputs": {
+      "chunk_length": 153,
+      "temporal_overlap": 17,
+      "anchor_strength": 0.99
+    }
+  },
+  "24": {
+    "class_type": "MMH3SpatialSplitParams",
+    "inputs": {
+      "upscale_width": 1024,
+      "upscale_height": 1024,
+      "tile_size_mode": "auto",
+      "tile_width": 512,
+      "tile_height": 512,
+      "grid_rows": 2,
+      "grid_cols": 2,
+      "spatial_w_overlap": 128,
+      "spatial_h_overlap": 128,
+      "fade_width": 32,
+      "fade_height": 32,
+      "min_tile_size": 256,
+      "overlap_mode": "earlier",
+      "overlap_blend": "linear",
+      "joint_steps": true,
+      "token_budget": 25000
+    }
+  },
+  "25": {
+    "class_type": "ConditioningZeroOut",
+    "inputs": {
+      "conditioning": ["5", 0]
+    }
+  },
+  "26": {
+    "class_type": "MMH3UltimateUpscale",
+    "inputs": {
+      "cfg": 1.0,
+      "model": ["12", 0],
+      "conditioning": ["5", 0],
+      "latent": ["22", 0],
+      "noise": ["14", 0],
+      "sampler": ["15", 0],
+      "sigmas": ["17", 1],
+      "negative": ["25", 0],
+      "temporal_split_param": ["23", 0],
+      "spatial_split_param": ["24", 0]
+    }
+  },
+  "27": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": ["26", 0],
+      "vae": ["3", 0]
+    }
+  },
+  "28": {
+    "class_type": "VAEDecodeAudio",
+    "inputs": {
+      "samples": ["26", 0],
+      "vae": ["4", 0]
+    }
+  },
+  "29": {
+    "class_type": "VHS_VideoCombine",
+    "inputs": {
+      "frame_rate": 24.0,
+      "loop_count": 0,
+      "filename_prefix": "h3_xuzhou/pass2/shot",
+      "format": "video/h264-mp4",
+      "pix_fmt": "yuv420p",
+      "crf": 19,
+      "save_metadata": true,
+      "trim_to_audio": false,
+      "pingpong": false,
+      "save_output": true,
+      "images": ["27", 0],
+      "audio": ["28", 0]
+    }
+  }
+}

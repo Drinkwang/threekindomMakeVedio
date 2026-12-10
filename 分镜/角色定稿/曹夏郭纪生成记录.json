@@ -1,0 +1,20 @@
+{
+  "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/曹夏郭纪锚图_定稿.jpg",
+  "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-199abc14-3dfc-4421-8fda-1c22460e5f47.jpg",
+  "prompt": "Use case: illustration-story.\nAsset type: shared SUPPORTING CHARACTER CONTINUITY sheet, same finely drawn Chinese2D historical drama rendering as Image1. Use image1 for linework, texture, material shading, palette and daylight ONLY, no main characters from it in this sheet.\nImage2 original Cao Cao middle-age sprite: dark purple-black high layered robes and shoulder layers, official headdress, belt and sword. Image3 original Xiahou Dun: brown dark topknot, teal crossed garment, dark segmented military armor with gold shoulders, leather belt. Image4 original Guo Jia: youthful male scholar in dark navy-purple robe, gold edging/vertical stole, tall tied dark hair, folded white feather fan. Image5 original Ji Ling: older bearded male officer with dark red tall helmet, red cape, brown-green crossed inner layers and segmented armor.\nLayout: exactly4 equal portrait9:16 panels in a2x2 on a tall9:16 sheet, thin charcoal gutters, each head to waist, muted reddish wood/gray backing, no labels/text.\nTOP LEFT Cao Cao: middle-aged Chinese man in his40s, calm strategic narrow eyes, neat black mustache and short beard, authoritative relaxed posture. Match original dark purple-black official military robes and crown, distinguish from Liu Bei with a squarer face and different layered crown/shoulders. No comic villain scowl or youthful gold armor.\nTOP RIGHT Xiahou Dun: adult male warrior with strong brow and short dark mustache, teal/dark armor and gold shoulders as sprite. Both eyes visible as source, no invented eyepatch/injury.\nBOTTOM LEFT Guo Jia: young adult clean-shaven male intelligent face, elegant purple/navy-gold scholar robes and folded pale feather fan, not generic white-crowned clerk.\nBOTTOM RIGHT Ji Ling: older long dark bearded officer, red tall helmet and cape, stern military presence, sprite chest/armor silhouette.\nCohesive clear finely drawn2D illustrated forms with subtle stepped/clustered texture like Image1, not photoreal/3D/watercolor, no new props or invented scars. Real adult anatomy. Reference sprites define costume; extend facial detail only. No story action or text.",
+  "referenced_image_paths": [
+    "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+    "/Users/arthurwang/Desktop/threekindom/Asset/人物/曹操中年形象.jpg",
+    "/Users/arthurwang/Desktop/threekindom/Asset/人物/夏侯淳.jpg",
+    "/Users/arthurwang/Desktop/threekindom/Asset/人物/郭嘉.jpg",
+    "/Users/arthurwang/Desktop/threekindom/Asset/人物/纪灵.jpg"
+  ],
+  "final_edit": {
+    "prompt": "Use case: precise-object-edit. Image1 is shared SUPPORTING CHARACTER sheet target.\nChange ONLY TOP LEFT Cao Cao to clearly differ from Liu Bei: make him a mature40s Chinese man with a broader square jaw and cheekbone, heavier hooded eyes, small natural brow/eye lines, a thicker downward mustache and somewhat longer neatly tapered dark beard. His face must not be a duplicate of the main Liu Bei. Calm assessing expression, not a scowl. Replace the visible overly ornate torso armor with layered dark purple-black OFFICIAL ROBES and a broad shoulder mantle like the original Cao Cao silhouette, restrained trim; distinct tall black formal crown. Keep belt/sword silhouette, palette and angle.\nChange ONLY TOP RIGHT Xiahou Dun's face to a broader muscular warrior face, stronger straight nose, fuller dark mustache and short squared chin beard; both eyes intact. Preserve his original teal crossed garment and black/gold armor exactly.\nKeep BOTTOM LEFT Guo Jia and BOTTOM RIGHT Ji Ling unchanged, keep all grid, framing, background and light. Same fine Chinese2D linework/material texture, no new prop, text or scar.",
+    "referenced_image_paths": [
+      "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/曹夏郭纪锚图_v1.jpg"
+    ]
+  },
+  "generator": "内置 ImageGen",
+  "layout": "左上曹操、右上夏侯惇、左下郭嘉、右下纪灵"
+}

@@ -1,0 +1,93 @@
+{
+  "title": "30秒预告",
+  "date": "2026-10-13",
+  "scope": "T01—T09共9个剧情镜头，3页；T10为真实游戏片尾待录屏。",
+  "sheets": [
+    {
+      "page": 1,
+      "first": 1,
+      "last": 4,
+      "refs": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/灵堂暗.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/小沛自宅.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/RiverDeep/粮仓.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/other/harman.jpg"
+      ],
+      "prompt": "Use case: illustration-story. Asset type: final-color STORYBOARD for a30second game-faithful promotional trailer. EXACT same finely drawn Chinese2D rendering, facial identity, clothing and delicate material grain as final continuity references. No text/labels/shotIDs/dialogue/UI/logo/watermark; all document/flag labels blank forpost. Each panel ONE action, no nestedframes. Mature Mi Zhu mid30s withthinmustache/chinbeard highribbedblackcrown whiteblue robe; hatlessChen sage/beige/plum. Liu purpleblack shortbeard. LuBu silverarmor/rededges. CaoCURRENT redrobe blackcrown olderbroaderface, NEVER youngerwhitegoldCao here. References define only indicated actors, do not add other cast. No new story event.\nLayout tall9:16 exactlyFOUR equal9:16 frames2x2 thincharcoalgutters.\nTOP LEFT T01: close funeral-door narrowcrack, frayedclothed servant's indistinct silhouette paused outside withsmallknife lowered near hip. Originalfuneral whitecloth/woodtablet/lanternspace fromimage2, fearfulunknownidentity, NOT monster/gore/strike, image5 onlyroughservantshape NOT collage.\nTOP RIGHT T02: Liu Bei sits suddenlyupright from modest originalXiaopei woodbed in daylight,image3 layout; samepurple face/outfit, takesbreath, emptyhands no dreamletter.\nBOTTOM LEFT T03: closehand Liu receives ordinaryXuZhou civicpaper atdaylitwoodoffice, not imperialdecree/no successionmagicseal.\nBOTTOM RIGHT T04: inside modest yellowplaster/timbergranary likeimage4 building, emptywooden shelves, foreground smallrice-measurebox nearEMPTY withfewgrains, onecontinuousdepthcomposition, no nestedpicture or starvingcrowd.",
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/30秒预告/第01页_T01至T04_v1.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-0e88da61-2745-4cf2-ab6d-f84645795f60.jpg",
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/灵堂暗.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/小沛自宅.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/RiverDeep/粮仓.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/other/harman.jpg"
+      ],
+      "version": 1,
+      "generator": "内置 ImageGen",
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "page": 2,
+      "first": 5,
+      "last": 8,
+      "refs": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/武将与主簿锚图_v1.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/亲卫锚图_v1.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/曹夏郭纪锚图_红袍定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/青梅煮酒.jpg"
+      ],
+      "prompt": "Use case: illustration-story. Asset type: final-color STORYBOARD for a30second game-faithful promotional trailer. EXACT same finely drawn Chinese2D rendering, facial identity, clothing and delicate material grain as final continuity references. No text/labels/shotIDs/dialogue/UI/logo/watermark; all document/flag labels blank forpost. Each panel ONE action, no nestedframes. Mature Mi Zhu mid30s withthinmustache/chinbeard highribbedblackcrown whiteblue robe; hatlessChen sage/beige/plum. Liu purpleblack shortbeard. LuBu silverarmor/rededges. CaoCURRENT redrobe blackcrown olderbroaderface, NEVER youngerwhitegoldCao here. References define only indicated actors, do not add other cast. No new story event.\nLayout tall9:16 exactlyFOUR equal9:16 frames2x2 thincharcoalgutters.\nTOP LEFT T05: maturebeardedMi Zhu and hatlessChen faceacrossmansion administrativewoodtable, Mi calmly presses BLANKallocationledger, restrainedconflict, ONLYthoseTWO notLiu, reddishlattice/daylight.\nTOP RIGHT T06: LuBu originalsilvergrayarmor/redcloth/highcrownhair steps across a GRAYSTONECITY GATE threshold in daylight, physicallystrong commander, no coup/battle/extra namedactors, no wine-roombackdrop.\nBOTTOM LEFT T07: WINTERNIGHTweatheredmilitarytent, cropped ElderJia roughfursleeve/agedRIGHTHAND with smallEAGLEHEADring lays HALFcoarsebread onearth, handbeginsto withdraw. Threeguards anchorimage3 Jia MIDDLE onlybodyclothes, no namelessfaceor death/gore/dismemberment. Onlyhalf bread notwhole roundcake.\nBOTTOM RIGHT T08: CURRENT middle-agedCao REDrobes likeimage4 TOP LEFT lifts pale-blue cup and looks toward OFFSCREEN Liu at SAME originalwine-roomlayoutimage5, claywarmingstove andgreenplums loweredge. No otherCaoactor, no youngerwhitegoldform.",
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/30秒预告/第02页_T05至T08_v2.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-6f48b281-1ad8-4fd5-90f3-fa1fcc1f0262.jpg",
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/武将与主簿锚图_v1.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/亲卫锚图_v1.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/曹夏郭纪锚图_红袍定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/青梅煮酒.jpg"
+      ],
+      "version": 2,
+      "generator": "内置 ImageGen",
+      "final_edit": {
+        "prompt": "Use case: precise-object-edit. Image1 is FOUR-PANEL trailer target. Change ONLY BOTTOM LEFT T07: remove the TWO standing armored background soldiers entirely, fill their places with an empty weathered winter military tent entrance and softly blurred canvas/wooden camp structure. No observer/crowd/violence. Change only the food in foreground into HALF of a FLAT coarse round wheat pancake/flatbread with ONE straight broken edge, about1cm thick, not a tall Western breadloaf or ball. Keep ElderJia's same aged right hand, small eagle-head ring, sleeve, action layinghalf onearth, winterground/light. All OTHER THREE panels exactly unchanged, especially matureMi and redrobedCao.",
+        "referenced_image_paths": [
+          "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/30秒预告/第02页_T05至T08_v1.jpg"
+        ]
+      },
+      "width": 941,
+      "height": 1672
+    },
+    {
+      "page": 3,
+      "first": 9,
+      "last": 9,
+      "refs": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第01页_15-01至15-04_v2.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/青梅煮酒.jpg"
+      ],
+      "prompt": "Use case: illustration-story. Asset type: final-color STORYBOARD for a30second game-faithful promotional trailer. EXACT same finely drawn Chinese2D rendering, facial identity, clothing and delicate material grain as final continuity references. No text/labels/shotIDs/dialogue/UI/logo/watermark; all document/flag labels blank forpost. Each panel ONE action, no nestedframes. Mature Mi Zhu mid30s withthinmustache/chinbeard highribbedblackcrown whiteblue robe; hatlessChen sage/beige/plum. Liu purpleblack shortbeard. LuBu silverarmor/rededges. CaoCURRENT redrobe blackcrown olderbroaderface, NEVER youngerwhitegoldCao here. References define only indicated actors, do not add other cast. No new story event.\nLayout SINGLE portrait9:16 frameT09, no grid/inset/otherframe.\nVerytightclose-up Liu Bei's PURPLE-sleeved hand gripping thenpaused on his NEW black-scabbard swordhilt with SILVERguard/pommel/fittings exactlylikeimage2 TOP LEFT. Plausible fingers/hand and swordatwaist, no blade drawn, no attack. Daylitwine-roomwood/stove softly outof focus asimage3. This newer sword is differentfrom oldblackgold swordgiftedtoZhangFei. Keep letteringareas blank, no Cao face or extracast.",
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/30秒预告/第03页_T09至T09_v2.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-a764e2c8-598a-4a06-811f-5dff7317fb78.jpg",
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第01页_15-01至15-04_v2.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/青梅煮酒.jpg"
+      ],
+      "version": 2,
+      "generator": "内置 ImageGen",
+      "final_edit": {
+        "prompt": "Use case: precise-object-edit. Image1 is SINGLE portrait T09. Correct ONLY Liu Bei's hand position: hand must firmly GRIP the black-wrapped sword HILT/HANDLE ABOVE its SILVER CROSSGUARD, with natural curled fingers/knuckles around handle. The black scabbard remains BELOW guard attached at waist; do not grip the scabbard halfway. Shift hand only enough to grasp true handle, sword stays fully SHEATHED with no blade out. Preserve purple sleeve, silver guard/pommel/scabbard fittings, goldbelt ornaments, garmenttexture, framing, light andbackground. No face/text/newaction.",
+        "referenced_image_paths": [
+          "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/30秒预告/第03页_T09至T09_v1.jpg"
+        ]
+      },
+      "width": 941,
+      "height": 1672
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "episode": 15,
+  "title": "天下英雄，只有两人",
+  "date": "2026-10-13",
+  "scope": "15-01至15-21共21个剧情镜头，6页；15-22实机片尾待录屏，未生成。",
+  "sheets": [
+    {
+      "episode": 15,
+      "title": "天下英雄，只有两人",
+      "page": 1,
+      "first": 1,
+      "last": 4,
+      "version": 3,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: precise-object-edit. Image1 is EDIT TARGET storyboard sheet, image2 reference middle-aged Cao Cao is TOP LEFT redrobed figure. Change ONLY Cao Cao in BOTTOM RIGHT15-04: all his outer robe, shoulder mantle and sleeve cloth become deepCRIMSON RED, black/gold edging. TOP LEFT15-01, TOP RIGHT15-02 and BOTTOM LEFT15-03 Liu Bei stay purple-black and completely unchanged. Preserve ALL faces, eyes/expressions, poses, props, sword positions, hands, otheractors, lighting, background, frameborders and style. No new text, no changes to flashbackyoungCao. Only selective middle-age Cao robe recoloring.",
+      "asset_ids": [
+        "liubei2",
+        "sword",
+        "letter",
+        "caocao",
+        "wine",
+        "cup"
+      ],
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第01页_15-01至15-04_v3.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-899923c8-8930-4492-80ab-9ca07dc2cf59.jpg",
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第01页_15-01至15-04_v1.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/曹夏郭纪锚图_红袍定稿.jpg"
+      ],
+      "edit_target": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第01页_15-01至15-04_v1.jpg",
+      "original_generation_prompt": "Use case: illustration-story. Asset type: GAME-FAITHFUL final color storyboard.\nStyle: match final character reference sheets EXACTLY, fine Chinese2D drawing, crisp linework and delicate material grain, warm wood/gray-violet shadows, cinematic natural illumination, no live action/3D/watercolor or coarse pixel blocks.\nMain reference sheet: upper-left Liu Bei adult mustache/short beard, purple-black layered attire and tied crown; upper-right Mi Zhu mature mid30s thin mustache/chin beard, high black ribbed crown white-gray/blue-teal robe; lower-left Cao Bao young clean-shaven red-haired military man with proud cool eyes and smug faint smile, black-gold armor/teal scarf; lower-right Chen Deng hatless brown hair beige/sage/plum.\nSupporting reference sheet: upper-left middle-age Cao Cao40s, squarer mature face thicker mustache/longer tapered beard, layered deep CRIMSON RED OFFICIAL ROBES/crown; upper-right Xiahou Dun broad warrior face both eyes visible, teal/dark armor/gold shoulders; lower-left Guo Jia young male scholar navy-purple/gold robe/feather fan; lower-right Ji Ling older long-bearded red helmet/red cape/dark armor.\nMartial reference sheet if supplied: upper-left Lu Bu silver-gray armor/red edges/high tied dark crown; upper-right Guan Yu green head cloth/robe long black beard; lower-left Zhang Fei brown rough hair gray armor/red cloth; lower-right older chief clerk black official hat, cream-white/blue collar short beard.\nUse ONLY actors required in the specific shot. References not cast invitations. Each frame ONE principal action, separate scenes/light as specified, credible hands/props/perspective. No text/labels/shotIDs/dialogue/captions/UI/watermark. All paper and flag name areas BLANK for correct post-typesetting. Never add battles/deaths/gore/new conspiracies/actors. Exact original action and sequence, no real-game CTA imitation.\nLayout: tall portrait9:16 sheet EXACTLY4 equal portrait9:16 frames2x2, thin charcoal gutters, top-left/right thenbottom-left/right.\nEP15 PAGE1\nOriginal springDAY Xudu wine room: two carved chairs/brown central desk/clay warmingstove/green plums/pale-blue smallcups/lattice daylight/bluepottedplant. ONLY Liu and Cao.01/03/06 handon swordhilt,08 halfdrawn,09 shortblademeet,10 Caowithdraws praises Liu's WIN,11 Liu sheathes,12 backtowine. No wound/assassination. NEW sword blackscabbard/silverfittings distinct from gifted old sword. Cup and body axes coherent.16 thunderlights eyes momentarily, returnsDAY.19 exposes plot by dialogue only, no conspiracymontage.\nTOP LEFT plannedID15-01(doNOTprint): location=许都寓所·日;camera=剑柄特写;VISIBLE ACTION=刘备的手停在剑柄上。;emotion context ONLY,DO NOT typeset=刘备（内心）：今日，杀不杀？;required asset actors=liubei2,sword\nTOP RIGHT plannedID15-02(doNOTprint): location=许都寓所·日;camera=文书近景;VISIBLE ACTION=刘备将密诏藏入衣襟。;emotion context ONLY,DO NOT typeset=旁白：刘备暗奉衣带诏，受命诛曹。;required asset actors=liubei2,letter\nBOTTOM LEFT plannedID15-03(doNOTprint): location=许都寓所·日;camera=刘备近景;VISIBLE ACTION=刘备坐着，手指始终未离剑鞘。;emotion context ONLY,DO NOT typeset=刘备（内心）：士人、袁绍、皇帝，都叫我杀曹操。;required asset actors=liubei2,sword\nBOTTOM RIGHT plannedID15-04(doNOTprint): location=许都酒宴·日;camera=曹操中景;VISIBLE ACTION=曹操抬杯相迎。;emotion context ONLY,DO NOT typeset=曹操：玄德，今日煮酒论天下。;required asset actors=caocao,wine,cup",
+      "note": "仅当下曹操改红衣；刘备紫黑及回忆曹操金白保留。",
+      "revisions": [
+        {
+          "prompt": "Use case: precise-object-edit. Image1 is FOUR-FRAME storyboard edit target. Change ONLY the small visible sword HILT/POMMEL/SCABBARD METAL FITTINGS at waist in TOP RIGHT15-02 Liu hiding the edict from GOLD to SILVER, keep black scabbard, matching the NEW silver-fitted sword already present in other handcloseups of this SAME episode. Do NOT change golden belt/clasp/chestpins/crown. No changes to Cao's RED robes or his OWN sword, all faces/poses/papers, other3frames, texture, framing and light remain exactly unchanged. Only this one visible Liu sword metal material correction. No text/newevent.",
+          "referenced_image_paths": [
+            "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第01页_15-01至15-04_v2.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "episode": 15,
+      "title": "天下英雄，只有两人",
+      "page": 2,
+      "first": 5,
+      "last": 8,
+      "version": 3,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: precise-object-edit. Image1 is EDIT TARGET storyboard sheet, image2 reference middle-aged Cao Cao is TOP LEFT redrobed figure. Change ONLY Cao Cao in BOTTOM LEFT15-07: outer robes/shoulder mantle/sleeves deepCRIMSON RED black/gold edging. Other3 panels are Liu Bei and remain completely unchanged purple-black. Preserve ALL faces, eyes/expressions, poses, props, sword positions, hands, otheractors, lighting, background, frameborders and style. No new text, no changes to flashbackyoungCao. Only selective middle-age Cao robe recoloring.",
+      "asset_ids": [
+        "liubei2",
+        "wine",
+        "sword",
+        "caocao"
+      ],
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第02页_15-05至15-08_v3.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-609fe30e-a905-4ad3-ab09-2bea05e8aa24.jpg",
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第02页_15-05至15-08_v1.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/曹夏郭纪锚图_红袍定稿.jpg"
+      ],
+      "edit_target": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第02页_15-05至15-08_v1.jpg",
+      "original_generation_prompt": "Use case: illustration-story. Asset type: GAME-FAITHFUL final color storyboard.\nStyle: match final character reference sheets EXACTLY, fine Chinese2D drawing, crisp linework and delicate material grain, warm wood/gray-violet shadows, cinematic natural illumination, no live action/3D/watercolor or coarse pixel blocks.\nMain reference sheet: upper-left Liu Bei adult mustache/short beard, purple-black layered attire and tied crown; upper-right Mi Zhu mature mid30s thin mustache/chin beard, high black ribbed crown white-gray/blue-teal robe; lower-left Cao Bao young clean-shaven red-haired military man with proud cool eyes and smug faint smile, black-gold armor/teal scarf; lower-right Chen Deng hatless brown hair beige/sage/plum.\nSupporting reference sheet: upper-left middle-age Cao Cao40s, squarer mature face thicker mustache/longer tapered beard, layered deep CRIMSON RED OFFICIAL ROBES/crown; upper-right Xiahou Dun broad warrior face both eyes visible, teal/dark armor/gold shoulders; lower-left Guo Jia young male scholar navy-purple/gold robe/feather fan; lower-right Ji Ling older long-bearded red helmet/red cape/dark armor.\nMartial reference sheet if supplied: upper-left Lu Bu silver-gray armor/red edges/high tied dark crown; upper-right Guan Yu green head cloth/robe long black beard; lower-left Zhang Fei brown rough hair gray armor/red cloth; lower-right older chief clerk black official hat, cream-white/blue collar short beard.\nUse ONLY actors required in the specific shot. References not cast invitations. Each frame ONE principal action, separate scenes/light as specified, credible hands/props/perspective. No text/labels/shotIDs/dialogue/captions/UI/watermark. All paper and flag name areas BLANK for correct post-typesetting. Never add battles/deaths/gore/new conspiracies/actors. Exact original action and sequence, no real-game CTA imitation.\nLayout: tall portrait9:16 sheet EXACTLY4 equal portrait9:16 frames2x2, thin charcoal gutters, top-left/right thenbottom-left/right.\nEP15 PAGE2\nOriginal springDAY Xudu wine room: two carved chairs/brown central desk/clay warmingstove/green plums/pale-blue smallcups/lattice daylight/bluepottedplant. ONLY Liu and Cao.01/03/06 handon swordhilt,08 halfdrawn,09 shortblademeet,10 Caowithdraws praises Liu's WIN,11 Liu sheathes,12 backtowine. No wound/assassination. NEW sword blackscabbard/silverfittings distinct from gifted old sword. Cup and body axes coherent.16 thunderlights eyes momentarily, returnsDAY.19 exposes plot by dialogue only, no conspiracymontage.\nTOP LEFT plannedID15-05(doNOTprint): location=许都酒宴·日;camera=刘备近景;VISIBLE ACTION=刘备落座，尚未接杯。;emotion context ONLY,DO NOT typeset=刘备：昔日情谊不敢忘，时势却已变。;required asset actors=liubei2,wine\nTOP RIGHT plannedID15-06(doNOTprint): location=许都酒宴·日;camera=手部特写;VISIBLE ACTION=刘备握紧剑柄。;emotion context ONLY,DO NOT typeset=silent;required asset actors=sword\nBOTTOM LEFT plannedID15-07(doNOTprint): location=许都酒宴·日;camera=曹操近景;VISIBLE ACTION=曹操目光落向佩剑。;emotion context ONLY,DO NOT typeset=曹操：昔日以剑论高低，今日再试身手？;required asset actors=caocao,sword\nBOTTOM RIGHT plannedID15-08(doNOTprint): location=酒宴旁空地·日;camera=拔剑局部;VISIBLE ACTION=刘备将剑抽出半尺。;emotion context ONLY,DO NOT typeset=silent;required asset actors=liubei2,sword",
+      "note": "仅当下曹操改红衣；刘备紫黑及回忆曹操金白保留。",
+      "revisions": [
+        {
+          "prompt": "Use case: precise-object-edit. Image1 is FOUR-FRAME storyboard edit target. Change ONLY the small visible sword HILT/POMMEL/SCABBARD METAL FITTINGS at waist in TOP LEFT15-05 Liu seated at the banquet from GOLD to SILVER, keep black scabbard, matching the NEW silver-fitted sword already present in other handcloseups of this SAME episode. Do NOT change golden belt/clasp/chestpins/crown. No changes to Cao's RED robes or his OWN sword, all faces/poses/papers, other3frames, texture, framing and light remain exactly unchanged. Only this one visible Liu sword metal material correction. No text/newevent.",
+          "referenced_image_paths": [
+            "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第02页_15-05至15-08_v2.jpg"
+          ]
+        }
+      ]
+    },
+    {
+      "episode": 15,
+      "title": "天下英雄，只有两人",
+      "page": 3,
+      "first": 9,
+      "last": 12,
+      "version": 2,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: precise-object-edit. Image1 is EDIT TARGET storyboard sheet, image2 reference middle-aged Cao Cao is TOP LEFT redrobed figure. Change ONLY Cao Cao clothing: TOP LEFT15-09 is the LEFT-side GOLD-hilt hand/sleeve, make that sleeve red; RIGHT-side SILVER-hilt Liu sleeve stayspurple. TOP RIGHT15-10 and BOTTOM RIGHT15-12 Cao's outer robes/shoulders/sleeves deepCRIMSON RED withblackgold edging. BOTTOM LEFT15-11 Liu stayspurple-black; in bottom-right FOREGROUND Liu stayspurple-black. Preserve ALL faces, eyes/expressions, poses, props, sword positions, hands, otheractors, lighting, background, frameborders and style. No new text, no changes to flashbackyoungCao. Only selective middle-age Cao robe recoloring.",
+      "asset_ids": [
+        "sword",
+        "caocao",
+        "liubei2",
+        "cup"
+      ],
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第03页_15-09至15-12_v2.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-ac19c8f6-facd-4576-acd1-024d0da669a1.jpg",
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第03页_15-09至15-12_v1.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/曹夏郭纪锚图_红袍定稿.jpg"
+      ],
+      "edit_target": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第03页_15-09至15-12_v1.jpg",
+      "original_generation_prompt": "Use case: illustration-story. Asset type: GAME-FAITHFUL final color storyboard.\nStyle: match final character reference sheets EXACTLY, fine Chinese2D drawing, crisp linework and delicate material grain, warm wood/gray-violet shadows, cinematic natural illumination, no live action/3D/watercolor or coarse pixel blocks.\nMain reference sheet: upper-left Liu Bei adult mustache/short beard, purple-black layered attire and tied crown; upper-right Mi Zhu mature mid30s thin mustache/chin beard, high black ribbed crown white-gray/blue-teal robe; lower-left Cao Bao young clean-shaven red-haired military man with proud cool eyes and smug faint smile, black-gold armor/teal scarf; lower-right Chen Deng hatless brown hair beige/sage/plum.\nSupporting reference sheet: upper-left middle-age Cao Cao40s, squarer mature face thicker mustache/longer tapered beard, layered deep CRIMSON RED OFFICIAL ROBES/crown; upper-right Xiahou Dun broad warrior face both eyes visible, teal/dark armor/gold shoulders; lower-left Guo Jia young male scholar navy-purple/gold robe/feather fan; lower-right Ji Ling older long-bearded red helmet/red cape/dark armor.\nMartial reference sheet if supplied: upper-left Lu Bu silver-gray armor/red edges/high tied dark crown; upper-right Guan Yu green head cloth/robe long black beard; lower-left Zhang Fei brown rough hair gray armor/red cloth; lower-right older chief clerk black official hat, cream-white/blue collar short beard.\nUse ONLY actors required in the specific shot. References not cast invitations. Each frame ONE principal action, separate scenes/light as specified, credible hands/props/perspective. No text/labels/shotIDs/dialogue/captions/UI/watermark. All paper and flag name areas BLANK for correct post-typesetting. Never add battles/deaths/gore/new conspiracies/actors. Exact original action and sequence, no real-game CTA imitation.\nLayout: tall portrait9:16 sheet EXACTLY4 equal portrait9:16 frames2x2, thin charcoal gutters, top-left/right thenbottom-left/right.\nEP15 PAGE3\nOriginal springDAY Xudu wine room: two carved chairs/brown central desk/clay warmingstove/green plums/pale-blue smallcups/lattice daylight/bluepottedplant. ONLY Liu and Cao.01/03/06 handon swordhilt,08 halfdrawn,09 shortblademeet,10 Caowithdraws praises Liu's WIN,11 Liu sheathes,12 backtowine. No wound/assassination. NEW sword blackscabbard/silverfittings distinct from gifted old sword. Cup and body axes coherent.16 thunderlights eyes momentarily, returnsDAY.19 exposes plot by dialogue only, no conspiracymontage.\nTOP LEFT plannedID15-09(doNOTprint): location=酒宴旁空地·日;camera=兵器特写;VISIBLE ACTION=两柄剑短暂相抵。;emotion context ONLY,DO NOT typeset=silent;required asset actors=sword\nTOP RIGHT plannedID15-10(doNOTprint): location=酒宴旁空地·日;camera=曹操近景;VISIBLE ACTION=曹操收势，向刘备点头。;emotion context ONLY,DO NOT typeset=曹操：好剑法！;required asset actors=caocao,sword\nBOTTOM LEFT plannedID15-11(doNOTprint): location=酒宴旁空地·日;camera=刘备中景;VISIBLE ACTION=刘备收剑拱手。;emotion context ONLY,DO NOT typeset=刘备：丞相过奖，备不过幽州武夫。;required asset actors=liubei2,sword\nBOTTOM RIGHT plannedID15-12(doNOTprint): location=许都酒宴·日;camera=杯近景;VISIBLE ACTION=曹操将酒杯推到刘备面前。;emotion context ONLY,DO NOT typeset=曹操：来，饮此杯。;required asset actors=cup,caocao",
+      "note": "仅当下曹操改红衣；刘备紫黑及回忆曹操金白保留。"
+    },
+    {
+      "episode": 15,
+      "title": "天下英雄，只有两人",
+      "page": 4,
+      "first": 13,
+      "last": 16,
+      "version": 1,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: illustration-story. Asset type: GAME-FAITHFUL final color storyboard.\nStyle: match final character reference sheets EXACTLY, fine Chinese2D drawing, crisp linework and delicate material grain, warm wood/gray-violet shadows, cinematic natural illumination, no live action/3D/watercolor or coarse pixel blocks.\nMain reference sheet: upper-left Liu Bei adult mustache/short beard, purple-black layered attire and tied crown; upper-right Mi Zhu mature mid30s thin mustache/chin beard, high black ribbed crown white-gray/blue-teal robe; lower-left Cao Bao young clean-shaven red-haired military man with proud cool eyes and smug faint smile, black-gold armor/teal scarf; lower-right Chen Deng hatless brown hair beige/sage/plum.\nSupporting reference sheet: upper-left middle-age Cao Cao40s, squarer mature face thicker mustache/longer tapered beard, layered deep CRIMSON RED OFFICIAL ROBES/crown; upper-right Xiahou Dun broad warrior face both eyes visible, teal/dark armor/gold shoulders; lower-left Guo Jia young male scholar navy-purple/gold robe/feather fan; lower-right Ji Ling older long-bearded red helmet/red cape/dark armor.\nMartial reference sheet if supplied: upper-left Lu Bu silver-gray armor/red edges/high tied dark crown; upper-right Guan Yu green head cloth/robe long black beard; lower-left Zhang Fei brown rough hair gray armor/red cloth; lower-right older chief clerk black official hat, cream-white/blue collar short beard.\nUse ONLY actors required in the specific shot. References not cast invitations. Each frame ONE principal action, separate scenes/light as specified, credible hands/props/perspective. No text/labels/shotIDs/dialogue/captions/UI/watermark. All paper and flag name areas BLANK for correct post-typesetting. Never add battles/deaths/gore/new conspiracies/actors. Exact original action and sequence, no real-game CTA imitation.\nLayout: tall portrait9:16 sheet EXACTLY4 equal portrait9:16 frames2x2, thin charcoal gutters, top-left/right thenbottom-left/right.\nEP15 PAGE4\nOriginal springDAY Xudu wine room: two carved chairs/brown central desk/clay warmingstove/green plums/pale-blue smallcups/lattice daylight/bluepottedplant. ONLY Liu and Cao.01/03/06 handon swordhilt,08 halfdrawn,09 shortblademeet,10 Caowithdraws praises Liu's WIN,11 Liu sheathes,12 backtowine. No wound/assassination. NEW sword blackscabbard/silverfittings distinct from gifted old sword. Cup and body axes coherent.16 thunderlights eyes momentarily, returnsDAY.19 exposes plot by dialogue only, no conspiracymontage.\nTOP LEFT plannedID15-13(doNOTprint): location=许都酒宴·日;camera=刘备近景;VISIBLE ACTION=刘备抬眼询问。;emotion context ONLY,DO NOT typeset=刘备：谁当为英雄？;required asset actors=liubei2\nTOP RIGHT plannedID15-14(doNOTprint): location=许都酒宴·日;camera=曹操近景;VISIBLE ACTION=曹操缓缓放下酒杯。;emotion context ONLY,DO NOT typeset=曹操：胸怀大志，腹有良谋，方为英雄。;required asset actors=caocao,cup\nBOTTOM LEFT plannedID15-15(doNOTprint): location=许都酒宴·日;camera=双人中景;VISIBLE ACTION=曹操看着刘备，不再环顾左右。;emotion context ONLY,DO NOT typeset=曹操：今天下英雄，惟使君与操耳。;required asset actors=caocao,liubei2,wine\nBOTTOM RIGHT plannedID15-16(doNOTprint): location=许都酒宴·日;camera=刘备特写;VISIBLE ACTION=惊雷照亮刘备眼睛。;emotion context ONLY,DO NOT typeset=刘备：我怎敢当……;required asset actors=liubei2,cup\nREFERENCE ROLES in exact order: Image1 统一角色锚图_定稿.jpg; Image2 曹夏郭纪锚图_红袍定稿.jpg; Image3 青梅煮酒.jpg. Each scene backdrop only where applicable; never copy whole cast.",
+      "asset_ids": [
+        "liubei2",
+        "caocao",
+        "cup",
+        "wine"
+      ],
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/曹夏郭纪锚图_红袍定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/青梅煮酒.jpg"
+      ],
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第04页_15-13至15-16_v1.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-0e5fcd5d-733e-4f56-9993-372d47fbb7f2.jpg"
+    },
+    {
+      "episode": 15,
+      "title": "天下英雄，只有两人",
+      "page": 5,
+      "first": 17,
+      "last": 20,
+      "version": 2,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: illustration-story. Asset type: GAME-FAITHFUL final color storyboard.\nStyle: match final character reference sheets EXACTLY, fine Chinese2D drawing, crisp linework and delicate material grain, warm wood/gray-violet shadows, cinematic natural illumination, no live action/3D/watercolor or coarse pixel blocks.\nMain reference sheet: upper-left Liu Bei adult mustache/short beard, purple-black layered attire and tied crown; upper-right Mi Zhu mature mid30s thin mustache/chin beard, high black ribbed crown white-gray/blue-teal robe; lower-left Cao Bao young clean-shaven red-haired military man with proud cool eyes and smug faint smile, black-gold armor/teal scarf; lower-right Chen Deng hatless brown hair beige/sage/plum.\nSupporting reference sheet: upper-left middle-age Cao Cao40s, squarer mature face thicker mustache/longer tapered beard, layered deep CRIMSON RED OFFICIAL ROBES/crown; upper-right Xiahou Dun broad warrior face both eyes visible, teal/dark armor/gold shoulders; lower-left Guo Jia young male scholar navy-purple/gold robe/feather fan; lower-right Ji Ling older long-bearded red helmet/red cape/dark armor.\nMartial reference sheet if supplied: upper-left Lu Bu silver-gray armor/red edges/high tied dark crown; upper-right Guan Yu green head cloth/robe long black beard; lower-left Zhang Fei brown rough hair gray armor/red cloth; lower-right older chief clerk black official hat, cream-white/blue collar short beard.\nUse ONLY actors required in the specific shot. References not cast invitations. Each frame ONE principal action, separate scenes/light as specified, credible hands/props/perspective. No text/labels/shotIDs/dialogue/captions/UI/watermark. All paper and flag name areas BLANK for correct post-typesetting. Never add battles/deaths/gore/new conspiracies/actors. Exact original action and sequence, no real-game CTA imitation.\nLayout: tall portrait9:16 sheet EXACTLY4 equal portrait9:16 frames2x2, thin charcoal gutters, top-left/right thenbottom-left/right.\nEP15 PAGE5\nOriginal springDAY Xudu wine room: two carved chairs/brown central desk/clay warmingstove/green plums/pale-blue smallcups/lattice daylight/bluepottedplant. ONLY Liu and Cao.01/03/06 handon swordhilt,08 halfdrawn,09 shortblademeet,10 Caowithdraws praises Liu's WIN,11 Liu sheathes,12 backtowine. No wound/assassination. NEW sword blackscabbard/silverfittings distinct from gifted old sword. Cup and body axes coherent.16 thunderlights eyes momentarily, returnsDAY.19 exposes plot by dialogue only, no conspiracymontage.\nTOP LEFT plannedID15-17(doNOTprint): location=许都酒宴·日;camera=曹操近景;VISIBLE ACTION=曹操将身体略向案前倾。;emotion context ONLY,DO NOT typeset=曹操：你我联手，何必再受袁绍摆布？;required asset actors=caocao\nTOP RIGHT plannedID15-18(doNOTprint): location=许都酒宴·日;camera=刘备近景;VISIBLE ACTION=刘备没有举杯。;emotion context ONLY,DO NOT typeset=刘备：胜败，皆令百姓涂炭。;required asset actors=liubei2,cup\nBOTTOM LEFT plannedID15-19(doNOTprint): location=许都酒宴·日;camera=曹操特写;VISIBLE ACTION=曹操把话说得很轻，视线不移。;emotion context ONLY,DO NOT typeset=曹操：衣带诏上有你，你还将我动向报给袁绍。;required asset actors=caocao,letter\nBOTTOM RIGHT plannedID15-20(doNOTprint): location=许都酒宴·日;camera=刘备特写;VISIBLE ACTION=刘备微张口，话停在唇边。;emotion context ONLY,DO NOT typeset=刘备：孟德……;required asset actors=liubei2\nREFERENCE ROLES in exact order: Image1 统一角色锚图_定稿.jpg; Image2 曹夏郭纪锚图_红袍定稿.jpg; Image3 青梅煮酒.jpg. Each scene backdrop only where applicable; never copy whole cast.",
+      "asset_ids": [
+        "caocao",
+        "liubei2",
+        "cup",
+        "letter"
+      ],
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/曹夏郭纪锚图_红袍定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/青梅煮酒.jpg"
+      ],
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第05页_15-17至15-20_v2.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-22f86aef-dbb1-434f-87e3-97e1744b82ef.jpg",
+      "final_edit": {
+        "prompt": "Use case: precise-object-edit. Image1 four frames. Change ONLY TOP RIGHT15-18 Liu Bei: he declines to raise the wine cup. Put the pale-blue cup on TABLE at lower edge and lower his hand near it, clearly NOT holding/raising the cup. Keep serious sameface, robe purpleblack and otherprops. Leave the other3frames and Cao's redrobe exactly unchanged. Preserve exact original illustration rendering, anatomy except specified hand, grid/frames, identities and all unmentioned details. No new text/actor/event.",
+        "referenced_image_paths": [
+          "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第05页_15-17至15-20_v1.jpg"
+        ]
+      }
+    },
+    {
+      "episode": 15,
+      "title": "天下英雄，只有两人",
+      "page": 6,
+      "first": 21,
+      "last": 21,
+      "version": 1,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: illustration-story. Asset type: GAME-FAITHFUL final color storyboard.\nStyle: match final character reference sheets EXACTLY, fine Chinese2D drawing, crisp linework and delicate material grain, warm wood/gray-violet shadows, cinematic natural illumination, no live action/3D/watercolor or coarse pixel blocks.\nMain reference sheet: upper-left Liu Bei adult mustache/short beard, purple-black layered attire and tied crown; upper-right Mi Zhu mature mid30s thin mustache/chin beard, high black ribbed crown white-gray/blue-teal robe; lower-left Cao Bao young clean-shaven red-haired military man with proud cool eyes and smug faint smile, black-gold armor/teal scarf; lower-right Chen Deng hatless brown hair beige/sage/plum.\nSupporting reference sheet: upper-left middle-age Cao Cao40s, squarer mature face thicker mustache/longer tapered beard, layered deep CRIMSON RED OFFICIAL ROBES/crown; upper-right Xiahou Dun broad warrior face both eyes visible, teal/dark armor/gold shoulders; lower-left Guo Jia young male scholar navy-purple/gold robe/feather fan; lower-right Ji Ling older long-bearded red helmet/red cape/dark armor.\nMartial reference sheet if supplied: upper-left Lu Bu silver-gray armor/red edges/high tied dark crown; upper-right Guan Yu green head cloth/robe long black beard; lower-left Zhang Fei brown rough hair gray armor/red cloth; lower-right older chief clerk black official hat, cream-white/blue collar short beard.\nUse ONLY actors required in the specific shot. References not cast invitations. Each frame ONE principal action, separate scenes/light as specified, credible hands/props/perspective. No text/labels/shotIDs/dialogue/captions/UI/watermark. All paper and flag name areas BLANK for correct post-typesetting. Never add battles/deaths/gore/new conspiracies/actors. Exact original action and sequence, no real-game CTA imitation.\nLayout: SINGLE portrait9:16 shot, no collage/inset/otherframe.\nEP15 PAGE6\nOriginal springDAY Xudu wine room: two carved chairs/brown central desk/clay warmingstove/green plums/pale-blue smallcups/lattice daylight/bluepottedplant. ONLY Liu and Cao.01/03/06 handon swordhilt,08 halfdrawn,09 shortblademeet,10 Caowithdraws praises Liu's WIN,11 Liu sheathes,12 backtowine. No wound/assassination. NEW sword blackscabbard/silverfittings distinct from gifted old sword. Cup and body axes coherent.16 thunderlights eyes momentarily, returnsDAY.19 exposes plot by dialogue only, no conspiracymontage.\nSINGLE FRAME plannedID15-21(doNOTprint): location=许都酒宴·日;camera=曹操中近景;VISIBLE ACTION=曹操坐定，不伸手碰剑。;emotion context ONLY,DO NOT typeset=曹操：若有心除我，便动手吧。;required asset actors=caocao,sword\nREFERENCE ROLES in exact order: Image1 统一角色锚图_定稿.jpg; Image2 曹夏郭纪锚图_红袍定稿.jpg; Image3 青梅煮酒.jpg. Each scene backdrop only where applicable; never copy whole cast.",
+      "asset_ids": [
+        "caocao",
+        "sword"
+      ],
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/曹夏郭纪锚图_红袍定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/青梅煮酒.jpg"
+      ],
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第15集/第06页_15-21至15-21_v1.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-ce86807a-7721-4790-95fb-3f21d405b844.jpg"
+    }
+  ]
+}

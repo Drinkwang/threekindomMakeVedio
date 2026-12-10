@@ -1,0 +1,21 @@
+{
+  "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+  "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-d5684843-e2b3-48ce-8d22-f81235c4756c.jpg",
+  "prompt": "Use case: precise-object-edit.\nImage1 is the FOUR-CHARACTER continuity sheet EDIT TARGET. Image2 is the USER'S Cao Bao facial/expression reference only; ignore all browser/video UI, subtitles, soldiers and overlaid text. Image3 is the USER'S Mi Zhu AGE and facial-hair reference only; ignore duration UI, crop and text.\nChange ONLY the TOP RIGHT Mi Zhu face and the BOTTOM LEFT Cao Bao face/proportion, all other areas and two other characters stay exactly unchanged.\nTOP RIGHT Mi Zhu: increase age to clearly mature Chinese male in his mid30s, with stronger adult cheek/jaw structure, gently heavier lower eyelids, subtle nasolabial lines, neat THIN MUSTACHE plus small pointed CHIN BEARD matching the mature scholarly administrator in image3. Dark facial hair, not gray or long old-man beard. Preserve his tall black ribbed crown, white-gray robe, blue-teal crossed layers, gold belt, pose and background. Mature steady eyes and dignified responsibility; no teenage doll-like face.\nBOTTOM LEFT Cao Bao: return toward the PREVIOUS ORIGINAL red-haired young male general's attractive hard face in image2, not the newly rough bearded brute. Match image2's narrow confident eyes, angled brows, smooth masculine jaw, CLEAN-SHAVEN mouth/chin (a tiny natural chin shadow at most). Slightly raise chin and add a controlled asymmetrical smug/aloof smile, a proud commanding antagonist's disdainful confidence rather than strained rage. Preserve auburn red high tied long hair and blue ornament, teal neck wrap, charcoal segmented armor/gold fittings and physically capable military build. Do not feminize, do not add a broad beard or weathered old wrinkles.\nPreserve TOP LEFT Liu Bei and BOTTOM RIGHT Chen Deng completely unchanged. Preserve same four-panel grid, lighting, stepped pixel clusters/materials and overall rendering. No text, no new plot/action. Only the two specified character revisions.",
+  "referenced_image_paths": [
+    "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_v1.jpg",
+    "/var/folders/l6/gc3h7vls0js1xl36h593vpl00000gn/T/codex-clipboard-6f639b79-358e-407f-9448-ba68b1ca90b0.jpg",
+    "/var/folders/l6/gc3h7vls0js1xl36h593vpl00000gn/T/codex-clipboard-55f9bcd5-f794-417c-b648-3078931ac07e.jpg"
+  ],
+  "generator": "内置 ImageGen",
+  "notes": [
+    "刘备左上；糜竺右上；曹豹左下；陈登右下。",
+    "最终曹豹使用年轻红发、无络腮胡、轻蔑傲气表情；此前粗胡茬版弃用。",
+    "糜竺按用户参考成熟为约35岁，有短髭与下巴须。"
+  ],
+  "archived_referenced_image_paths": [
+    "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_v1.jpg",
+    "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/用户参考_曹豹.jpg",
+    "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/用户参考_糜竺.jpg"
+  ]
+}

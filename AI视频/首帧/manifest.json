@@ -1,0 +1,466 @@
+[
+  {
+    "episode": "第01集",
+    "page": 1,
+    "shot": "01-01",
+    "start": "00:00",
+    "end": "00:03",
+    "duration": 3,
+    "source": "第01页_01-01至01-04_v3.jpg",
+    "crop": [
+      15,
+      0,
+      461,
+      815
+    ],
+    "first_frame": "首帧/第01集/01-01.jpg"
+  },
+  {
+    "episode": "第01集",
+    "page": 1,
+    "shot": "01-02",
+    "start": "00:03",
+    "end": "00:08",
+    "duration": 5,
+    "source": "第01页_01-01至01-04_v3.jpg",
+    "crop": [
+      479,
+      0,
+      928,
+      815
+    ],
+    "first_frame": "首帧/第01集/01-02.jpg"
+  },
+  {
+    "episode": "第01集",
+    "page": 1,
+    "shot": "01-03",
+    "start": "00:08",
+    "end": "00:12",
+    "duration": 4,
+    "source": "第01页_01-01至01-04_v3.jpg",
+    "crop": [
+      15,
+      829,
+      461,
+      1672
+    ],
+    "first_frame": "首帧/第01集/01-03.jpg"
+  },
+  {
+    "episode": "第01集",
+    "page": 1,
+    "shot": "01-04",
+    "start": "00:12",
+    "end": "00:17",
+    "duration": 5,
+    "source": "第01页_01-01至01-04_v3.jpg",
+    "crop": [
+      479,
+      829,
+      928,
+      1672
+    ],
+    "first_frame": "首帧/第01集/01-04.jpg"
+  },
+  {
+    "episode": "第01集",
+    "page": 2,
+    "shot": "01-05",
+    "start": "00:17",
+    "end": "00:23",
+    "duration": 6,
+    "source": "第02页_01-05至01-08_v2.jpg",
+    "crop": [
+      14,
+      0,
+      464,
+      814
+    ],
+    "first_frame": "首帧/第01集/01-05.jpg"
+  },
+  {
+    "episode": "第01集",
+    "page": 2,
+    "shot": "01-06",
+    "start": "00:23",
+    "end": "00:29",
+    "duration": 6,
+    "source": "第02页_01-05至01-08_v2.jpg",
+    "crop": [
+      485,
+      0,
+      927,
+      814
+    ],
+    "first_frame": "首帧/第01集/01-06.jpg"
+  },
+  {
+    "episode": "第01集",
+    "page": 2,
+    "shot": "01-07",
+    "start": "00:29",
+    "end": "00:32",
+    "duration": 3,
+    "source": "第02页_01-05至01-08_v2.jpg",
+    "crop": [
+      14,
+      827,
+      464,
+      1672
+    ],
+    "first_frame": "首帧/第01集/01-07.jpg"
+  },
+  {
+    "episode": "第01集",
+    "page": 2,
+    "shot": "01-08",
+    "start": "00:32",
+    "end": "00:36",
+    "duration": 4,
+    "source": "第02页_01-05至01-08_v2.jpg",
+    "crop": [
+      485,
+      827,
+      927,
+      1672
+    ],
+    "first_frame": "首帧/第01集/01-08.jpg"
+  },
+  {
+    "episode": "第01集",
+    "page": 3,
+    "shot": "01-09",
+    "start": "00:36",
+    "end": "00:40",
+    "duration": 4,
+    "source": "第03页_01-09至01-12_v1.jpg",
+    "crop": [
+      15,
+      0,
+      462,
+      823
+    ],
+    "first_frame": "首帧/第01集/01-09.jpg"
+  },
+  {
+    "episode": "第01集",
+    "page": 3,
+    "shot": "01-10",
+    "start": "00:40",
+    "end": "00:45",
+    "duration": 5,
+    "source": "第03页_01-09至01-12_v1.jpg",
+    "crop": [
+      480,
+      0,
+      927,
+      823
+    ],
+    "first_frame": "首帧/第01集/01-10.jpg"
+  },
+  {
+    "episode": "第01集",
+    "page": 3,
+    "shot": "01-11",
+    "start": "00:45",
+    "end": "00:51",
+    "duration": 6,
+    "source": "第03页_01-09至01-12_v1.jpg",
+    "crop": [
+      15,
+      835,
+      462,
+      1672
+    ],
+    "first_frame": "首帧/第01集/01-11.jpg"
+  },
+  {
+    "episode": "第01集",
+    "page": 3,
+    "shot": "01-12",
+    "start": "00:51",
+    "end": "00:58",
+    "duration": 7,
+    "source": "第03页_01-09至01-12_v1.jpg",
+    "crop": [
+      480,
+      835,
+      927,
+      1672
+    ],
+    "first_frame": "首帧/第01集/01-12.jpg"
+  },
+  {
+    "episode": "第01集",
+    "page": 4,
+    "shot": "01-13",
+    "start": "00:58",
+    "end": "01:03",
+    "duration": 5,
+    "source": "第04页_01-13至01-16_v1.jpg",
+    "crop": [
+      14,
+      0,
+      464,
+      819
+    ],
+    "first_frame": "首帧/第01集/01-13.jpg"
+  },
+  {
+    "episode": "第01集",
+    "page": 4,
+    "shot": "01-14",
+    "start": "01:03",
+    "end": "01:10",
+    "duration": 7,
+    "source": "第04页_01-13至01-16_v1.jpg",
+    "crop": [
+      480,
+      0,
+      928,
+      819
+    ],
+    "first_frame": "首帧/第01集/01-14.jpg"
+  },
+  {
+    "episode": "第01集",
+    "page": 4,
+    "shot": "01-15",
+    "start": "01:10",
+    "end": "01:15",
+    "duration": 5,
+    "source": "第04页_01-13至01-16_v1.jpg",
+    "crop": [
+      14,
+      831,
+      464,
+      1672
+    ],
+    "first_frame": "首帧/第01集/01-15.jpg"
+  },
+  {
+    "episode": "第01集",
+    "page": 4,
+    "shot": "01-16",
+    "start": "01:15",
+    "end": "01:22",
+    "duration": 7,
+    "source": "第04页_01-13至01-16_v1.jpg",
+    "crop": [
+      480,
+      831,
+      928,
+      1672
+    ],
+    "first_frame": "首帧/第01集/01-16.jpg"
+  },
+  {
+    "episode": "第01集",
+    "page": 5,
+    "shot": "01-17",
+    "start": "01:22",
+    "end": "01:29",
+    "duration": 7,
+    "source": "第05页_01-17至01-20_v1.jpg",
+    "crop": [
+      14,
+      0,
+      467,
+      795
+    ],
+    "first_frame": "首帧/第01集/01-17.jpg"
+  },
+  {
+    "episode": "第01集",
+    "page": 5,
+    "shot": "01-18",
+    "start": "01:29",
+    "end": "01:37",
+    "duration": 8,
+    "source": "第05页_01-17至01-20_v1.jpg",
+    "crop": [
+      480,
+      0,
+      928,
+      795
+    ],
+    "first_frame": "首帧/第01集/01-18.jpg"
+  },
+  {
+    "episode": "第01集",
+    "page": 5,
+    "shot": "01-19",
+    "start": "01:37",
+    "end": "01:44",
+    "duration": 7,
+    "source": "第05页_01-17至01-20_v1.jpg",
+    "crop": [
+      14,
+      808,
+      467,
+      1672
+    ],
+    "first_frame": "首帧/第01集/01-19.jpg"
+  },
+  {
+    "episode": "第01集",
+    "page": 5,
+    "shot": "01-20",
+    "start": "01:44",
+    "end": "01:49",
+    "duration": 5,
+    "source": "第05页_01-17至01-20_v1.jpg",
+    "crop": [
+      480,
+      808,
+      928,
+      1672
+    ],
+    "first_frame": "首帧/第01集/01-20.jpg"
+  },
+  {
+    "episode": "30秒预告",
+    "page": 1,
+    "shot": "T01",
+    "start": "00:00",
+    "end": "00:03",
+    "duration": 3,
+    "source": "第01页_T01至T04_v1.jpg",
+    "crop": [
+      15,
+      0,
+      463,
+      817
+    ],
+    "first_frame": "首帧/30秒预告/T01.jpg"
+  },
+  {
+    "episode": "30秒预告",
+    "page": 1,
+    "shot": "T02",
+    "start": "00:03",
+    "end": "00:06",
+    "duration": 3,
+    "source": "第01页_T01至T04_v1.jpg",
+    "crop": [
+      481,
+      0,
+      927,
+      817
+    ],
+    "first_frame": "首帧/30秒预告/T02.jpg"
+  },
+  {
+    "episode": "30秒预告",
+    "page": 1,
+    "shot": "T03",
+    "start": "00:06",
+    "end": "00:09",
+    "duration": 3,
+    "source": "第01页_T01至T04_v1.jpg",
+    "crop": [
+      15,
+      827,
+      463,
+      1672
+    ],
+    "first_frame": "首帧/30秒预告/T03.jpg"
+  },
+  {
+    "episode": "30秒预告",
+    "page": 1,
+    "shot": "T04",
+    "start": "00:09",
+    "end": "00:12",
+    "duration": 3,
+    "source": "第01页_T01至T04_v1.jpg",
+    "crop": [
+      481,
+      827,
+      927,
+      1672
+    ],
+    "first_frame": "首帧/30秒预告/T04.jpg"
+  },
+  {
+    "episode": "30秒预告",
+    "page": 2,
+    "shot": "T05",
+    "start": "00:12",
+    "end": "00:15",
+    "duration": 3,
+    "source": "第02页_T05至T08_v2.jpg",
+    "crop": [
+      14,
+      0,
+      467,
+      818
+    ],
+    "first_frame": "首帧/30秒预告/T05.jpg"
+  },
+  {
+    "episode": "30秒预告",
+    "page": 2,
+    "shot": "T06",
+    "start": "00:15",
+    "end": "00:18",
+    "duration": 3,
+    "source": "第02页_T05至T08_v2.jpg",
+    "crop": [
+      481,
+      0,
+      929,
+      818
+    ],
+    "first_frame": "首帧/30秒预告/T06.jpg"
+  },
+  {
+    "episode": "30秒预告",
+    "page": 2,
+    "shot": "T07",
+    "start": "00:18",
+    "end": "00:21",
+    "duration": 3,
+    "source": "第02页_T05至T08_v2.jpg",
+    "crop": [
+      14,
+      822,
+      467,
+      1672
+    ],
+    "first_frame": "首帧/30秒预告/T07.jpg"
+  },
+  {
+    "episode": "30秒预告",
+    "page": 2,
+    "shot": "T08",
+    "start": "00:21",
+    "end": "00:24",
+    "duration": 3,
+    "source": "第02页_T05至T08_v2.jpg",
+    "crop": [
+      481,
+      822,
+      929,
+      1672
+    ],
+    "first_frame": "首帧/30秒预告/T08.jpg"
+  },
+  {
+    "episode": "30秒预告",
+    "page": 3,
+    "shot": "T09",
+    "start": "00:24",
+    "end": "00:26",
+    "duration": 2,
+    "source": "第03页_T09至T09_v2.jpg",
+    "crop": [
+      0,
+      0,
+      941,
+      1672
+    ],
+    "first_frame": "首帧/30秒预告/T09.jpg"
+  }
+]

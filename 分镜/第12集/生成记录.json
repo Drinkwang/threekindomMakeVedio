@@ -1,0 +1,154 @@
+{
+  "episode": 12,
+  "title": "把世道劈出个仁字",
+  "date": "2026-10-13",
+  "scope": "21个剧情镜头；实机片尾未生成",
+  "sheets": [
+    {
+      "page": 1,
+      "first": 1,
+      "last": 4,
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第12集/第01页_12-01至12-04_v1.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13415-d6cd-7971-a28f-93fe11bb30b7/exec-1ee4f16d-5b10-4996-9c9c-7f004c0cd9f8.jpg",
+      "version": 1,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: illustration-story. Asset: finished storyboard contact sheet for a Chinese Three Kingdoms short drama. Refined hand-painted Chinese 2D animation, clean detailed ink linework, textured fabrics and armor, cinematic natural lighting, mature dramatic faces, exactly match the character anchors. NOT pixel art, NOT photo, NOT 3D.\nLayout: Exactly FOUR independent portrait 9:16 frames arranged 2 x 2, reading top-left then top-right then bottom-left then bottom-right, equal size, thin black gutters, total sheet portrait 9:16. Each frame one coherent moment, no nested panels. Tiny clear white shot number in lower-left of each frame only. No Chinese lettering, captions, title, watermark, game UI. All paper surfaces blank for later typography.\nCharacter reference image 1: TOP LEFT Liu Bei (purple-black robe and dark armor, high tied hair crown, narrow black mustache and short goatee); TOP RIGHT Mi Zhu (about 35, visibly mature male, short mustache and chin beard, tall black ribbed official crown, white outer robe over blue/teal layers); BOTTOM RIGHT Chen Deng (brown tied hair without official hat, young clean face, beige robe, sage-gray collar, plum sash); BOTTOM LEFT Cao Bao is not to appear unless specified. Preserve exact faces, silhouette and palette.\nCharacter reference image 2 when supplied is general anchor: TOP RIGHT Guan Yu (green headwrap/robe, very long dark beard); BOTTOM LEFT Zhang Fei (strong rugged adult, black hair, short thick beard, red scarf, black/gold armor); BOTTOM RIGHT older clerk (black official cap, white/blue robe, short beard). The red general top left is Lü Bu and must NOT appear unless explicitly requested.\nImportant staging: Draw only the specified characters per frame. Five-finger hands, accurate gaze and spatial separation. No gore, no bare injuries, no corpses unless a peaceful fully clothed memorial pose specifically described. No invented battles, assassin, spying, or extra named characters. Anonymous messengers are simple brown/gray-clothed male soldiers. Sword after episode10-02 belongs to Zhang Fei, Liu Bei has NO same sword at waist.\nLOCATION AND CONTINUITY: WinterDUSKdamagedcanvas tent,weakLiuBeiandyoungWuming.01LiuBeiweakraiseshand,NOknifeanywhere;02WumingstandsfullyclothedwitholdshortdaggerLOWatSIDEclearlyseparatedfrombodyandpointtoearth,leftwristblackhaircord;03ONLYhandsputJia'sclothrelicbundleintoWuming'srobe,preserveleftblackhaircord,NOknife;04ONLYLiuBeifaceverytightshocktears,NOweaponorWumingbody.\nFRAMES:\nTOP LEFT label \"12-01\": 刘备气弱近景. Action 刘备向无名抬起一只手。. Continuity 冬日黄昏破帐，刘备极度虚弱抬手；无名在画外。不要在图中绘制台词。.\nTOP RIGHT label \"12-02\": 无名半身中景，短匕与身体保持分离. Action 无名从坐处站起。. Continuity 年轻无名粗布战袍站起；旧短匕垂在身侧，刀与人体明确分离且刀尖朝地。左腕刘备黑发绳保留。.\nBOTTOM LEFT label \"12-03\": 无名手部近景，布包遮住遗物. Action 无名把甲鹰头戒布包收回怀中。. Continuity 无名把甲鹰头戒小布包收入怀中；短匕不入镜，完整手掌腕黑发。.\nBOTTOM RIGHT label \"12-04\": 仅刘备面部近景，无名身体和短匕在画外. Action 刘备瞳孔骤然一缩，只拍面部。. Continuity 只有刘备震惊面部大特写，眼中泪光与瞳孔紧缩；整个画面无刀、无无名身体、无伤害。.\nSTRICT PROP OVERRIDE: Liu Bei carries NO sword, NO sheath, NO sword hilt at his waist or hands in any frame in this episode. Only his ordinary belt and armor skirt are there. His former sword has already been given to Zhang Fei.\nImage3 character reference sheet ONLY: LEFT Wuming young clean-shaven brown tied hair rough gray-brown clothing and OLD SHORTdagger; CENTER Jia elderly long gray-white beard,brownheadwrap,fur-edgedshoulder/singlegrayplate,bowandquiver; RIGHT Yi40s ruggedshortbrownmessyhair/brownstubble,patchedbrownleatherlayers. These are distinct faces. Wuming MUST NOT use the LiuBei/ChenDeng face, and wears no metalgeneralarmor. Winter-survival frames: all faces paler, visibly tired and weak with subtle gaunt cheek shadows, no bloody wounds, no beauty-smile. Warm light on skin remains subtle, stronger coldgraywinter light fromtentdoor.",
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/武将与主簿锚图_v1.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/亲卫锚图_v1.jpg"
+      ],
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "page": 2,
+      "first": 5,
+      "last": 8,
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第12集/第02页_12-05至12-08_v1.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13415-d6cd-7971-a28f-93fe11bb30b7/exec-3eff0c63-a765-4fcd-bf4a-edd926889f89.jpg",
+      "version": 1,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: illustration-story. Asset: finished storyboard contact sheet for a Chinese Three Kingdoms short drama. Refined hand-painted Chinese 2D animation, clean detailed ink linework, textured fabrics and armor, cinematic natural lighting, mature dramatic faces, exactly match the character anchors. NOT pixel art, NOT photo, NOT 3D.\nLayout: Exactly FOUR independent portrait 9:16 frames arranged 2 x 2, reading top-left then top-right then bottom-left then bottom-right, equal size, thin black gutters, total sheet portrait 9:16. Each frame one coherent moment, no nested panels. Tiny clear white shot number in lower-left of each frame only. No Chinese lettering, captions, title, watermark, game UI. All paper surfaces blank for later typography.\nCharacter reference image 1: TOP LEFT Liu Bei (purple-black robe and dark armor, high tied hair crown, narrow black mustache and short goatee); TOP RIGHT Mi Zhu (about 35, visibly mature male, short mustache and chin beard, tall black ribbed official crown, white outer robe over blue/teal layers); BOTTOM RIGHT Chen Deng (brown tied hair without official hat, young clean face, beige robe, sage-gray collar, plum sash); BOTTOM LEFT Cao Bao is not to appear unless specified. Preserve exact faces, silhouette and palette.\nCharacter reference image 2 when supplied is general anchor: TOP RIGHT Guan Yu (green headwrap/robe, very long dark beard); BOTTOM LEFT Zhang Fei (strong rugged adult, black hair, short thick beard, red scarf, black/gold armor); BOTTOM RIGHT older clerk (black official cap, white/blue robe, short beard). The red general top left is Lü Bu and must NOT appear unless explicitly requested.\nImportant staging: Draw only the specified characters per frame. Five-finger hands, accurate gaze and spatial separation. No gore, no bare injuries, no corpses unless a peaceful fully clothed memorial pose specifically described. No invented battles, assassin, spying, or extra named characters. Anonymous messengers are simple brown/gray-clothed male soldiers. Sword after episode10-02 belongs to Zhang Fei, Liu Bei has NO same sword at waist.\nLOCATION AND CONTINUITY: SamewinterDUSKtent.05ONLYcleanblackceramicpotupperrimandheavysteam completelyobscuringcontents,noredliquid,nofoodchunks,nopeople.06WumingSHOULDERSUP determinedweakfacefullyclothed,noabdomen;07LiuBeiclosetears;08WuminglefthandgentlywipesLiuBeitears,blackHAIRcordonleftwrist. NOweapons,NOinjuries.\nFRAMES:\nTOP LEFT label \"12-05\": 陶瓮上沿局部，蒸气构图完全挡住内容. Action 陶瓮上方升起一缕蒸气。. Continuity 黑陶瓮上沿局部，洁净完整外壁和浓蒸气完全遮挡容器内容。无人、无血液、无肉块、无暗红液体。.\nTOP RIGHT label \"12-06\": 无名肩部以上正面近景. Action 无名将目光定在刘备脸上。. Continuity 无名肩部以上神情决绝而气弱，完整粗布衣领；不拍腹部，无血迹。.\nBOTTOM LEFT label \"12-07\": 刘备近景. Action 刘备眼中涌出泪水。. Continuity 遵循同页前镜时空和人物位置；对白只在后期添加。.\nBOTTOM RIGHT label \"12-08\": 刘备面部与无名手部近景，腕间黑发可见. Action 无名轻轻擦去刘备脸上的泪。. Continuity 无名手轻擦刘备面颊的泪，左腕一缕黑发绳可见。完整干净皮肤，无身体伤害。.\nSTRICT PROP OVERRIDE: Liu Bei carries NO sword, NO sheath, NO sword hilt at his waist or hands in any frame in this episode. Only his ordinary belt and armor skirt are there. His former sword has already been given to Zhang Fei.\nImage3 character reference sheet ONLY: LEFT Wuming young clean-shaven brown tied hair rough gray-brown clothing and OLD SHORTdagger; CENTER Jia elderly long gray-white beard,brownheadwrap,fur-edgedshoulder/singlegrayplate,bowandquiver; RIGHT Yi40s ruggedshortbrownmessyhair/brownstubble,patchedbrownleatherlayers. These are distinct faces. Wuming MUST NOT use the LiuBei/ChenDeng face, and wears no metalgeneralarmor. Winter-survival frames: all faces paler, visibly tired and weak with subtle gaunt cheek shadows, no bloody wounds, no beauty-smile. Warm light on skin remains subtle, stronger coldgraywinter light fromtentdoor.",
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/武将与主簿锚图_v1.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/亲卫锚图_v1.jpg"
+      ],
+      "size": [
+        941,
+        1671
+      ]
+    },
+    {
+      "page": 3,
+      "first": 9,
+      "last": 12,
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第12集/第03页_12-09至12-12_v1.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13415-d6cd-7971-a28f-93fe11bb30b7/exec-4da28afa-843f-40f6-aaf1-092a023497fe.jpg",
+      "version": 1,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: illustration-story. Asset: finished storyboard contact sheet for a Chinese Three Kingdoms short drama. Refined hand-painted Chinese 2D animation, clean detailed ink linework, textured fabrics and armor, cinematic natural lighting, mature dramatic faces, exactly match the character anchors. NOT pixel art, NOT photo, NOT 3D.\nLayout: Exactly FOUR independent portrait 9:16 frames arranged 2 x 2, reading top-left then top-right then bottom-left then bottom-right, equal size, thin black gutters, total sheet portrait 9:16. Each frame one coherent moment, no nested panels. Tiny clear white shot number in lower-left of each frame only. No Chinese lettering, captions, title, watermark, game UI. All paper surfaces blank for later typography.\nCharacter reference image 1: TOP LEFT Liu Bei (purple-black robe and dark armor, high tied hair crown, narrow black mustache and short goatee); TOP RIGHT Mi Zhu (about 35, visibly mature male, short mustache and chin beard, tall black ribbed official crown, white outer robe over blue/teal layers); BOTTOM RIGHT Chen Deng (brown tied hair without official hat, young clean face, beige robe, sage-gray collar, plum sash); BOTTOM LEFT Cao Bao is not to appear unless specified. Preserve exact faces, silhouette and palette.\nCharacter reference image 2 when supplied is general anchor: TOP RIGHT Guan Yu (green headwrap/robe, very long dark beard); BOTTOM LEFT Zhang Fei (strong rugged adult, black hair, short thick beard, red scarf, black/gold armor); BOTTOM RIGHT older clerk (black official cap, white/blue robe, short beard). The red general top left is Lü Bu and must NOT appear unless explicitly requested.\nImportant staging: Draw only the specified characters per frame. Five-finger hands, accurate gaze and spatial separation. No gore, no bare injuries, no corpses unless a peaceful fully clothed memorial pose specifically described. No invented battles, assassin, spying, or extra named characters. Anonymous messengers are simple brown/gray-clothed male soldiers. Sword after episode10-02 belongs to Zhang Fei, Liu Bei has NO same sword at waist.\nLOCATION AND CONTINUITY: SamewinterDUSKtent.09WumingSHOULDERSUPweakpeacefuleyeslookingLiuBei;10Wuminglefthandfingersnaturallyrelax,thinblackhaircordstillonwrist;11LiuBeigrievingholdingpeacefullydeceasedWumingfullycoveredbyintactcoarse robe,handsandsleevescompletelycoverabdomen,noinjuries,noneexposed;12LiuBeifingersstrokeJia'seagle-headmetalringonly,clothbundlehidescontents,nohumanremains.\nFRAMES:\nTOP LEFT label \"12-09\": 无名肩部以上近景. Action 无名微微抬眼。. Continuity 无名肩部以上极近景，衰弱而释然，衣领完整，视线抬向刘备。.\nTOP RIGHT label \"12-10\": 无名手部近景，发丝仍系腕间. Action 无名手指无力松开。. Continuity 无名自然无力松开的完整手，左腕黑发仍系紧；无匕首或伤口。.\nBOTTOM LEFT label \"12-11\": 刘备与衣袍覆盖的无名中景. Action 刘备抱紧已死的无名。. Continuity 悲伤刘备抱住无名，无名闭眼、全身完好衣袍遮盖，腹部被袍袖和构图完全挡住；无血、无武器。.\nBOTTOM RIGHT label \"12-12\": 刘备手与遗物布包近景. Action 刘备指腹摩挲甲鹰头戒。. Continuity 刘备指腹触摸布包中甲的鹰头戒，只有戒面和布料、完整手掌；无断指。.\nSTRICT PROP OVERRIDE: Liu Bei carries NO sword, NO sheath, NO sword hilt at his waist or hands in any frame in this episode. Only his ordinary belt and armor skirt are there. His former sword has already been given to Zhang Fei.\nImage3 character reference sheet ONLY: LEFT Wuming young clean-shaven brown tied hair rough gray-brown clothing and OLD SHORTdagger; CENTER Jia elderly long gray-white beard,brownheadwrap,fur-edgedshoulder/singlegrayplate,bowandquiver; RIGHT Yi40s ruggedshortbrownmessyhair/brownstubble,patchedbrownleatherlayers. These are distinct faces. Wuming MUST NOT use the LiuBei/ChenDeng face, and wears no metalgeneralarmor. Winter-survival frames: all faces paler, visibly tired and weak with subtle gaunt cheek shadows, no bloody wounds, no beauty-smile. Warm light on skin remains subtle, stronger coldgraywinter light fromtentdoor.",
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/武将与主簿锚图_v1.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/亲卫锚图_v1.jpg"
+      ],
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "page": 4,
+      "first": 13,
+      "last": 16,
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第12集/第04页_12-13至12-16_v1.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13415-d6cd-7971-a28f-93fe11bb30b7/exec-13836cd5-27f6-4945-9e73-ae8769a83bdd.jpg",
+      "version": 1,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: illustration-story. Asset: finished storyboard contact sheet for a Chinese Three Kingdoms short drama. Refined hand-painted Chinese 2D animation, clean detailed ink linework, textured fabrics and armor, cinematic natural lighting, mature dramatic faces, exactly match the character anchors. NOT pixel art, NOT photo, NOT 3D.\nLayout: Exactly FOUR independent portrait 9:16 frames arranged 2 x 2, reading top-left then top-right then bottom-left then bottom-right, equal size, thin black gutters, total sheet portrait 9:16. Each frame one coherent moment, no nested panels. Tiny clear white shot number in lower-left of each frame only. No Chinese lettering, captions, title, watermark, game UI. All paper surfaces blank for later typography.\nCharacter reference image 1: TOP LEFT Liu Bei (purple-black robe and dark armor, high tied hair crown, narrow black mustache and short goatee); TOP RIGHT Mi Zhu (about 35, visibly mature male, short mustache and chin beard, tall black ribbed official crown, white outer robe over blue/teal layers); BOTTOM RIGHT Chen Deng (brown tied hair without official hat, young clean face, beige robe, sage-gray collar, plum sash); BOTTOM LEFT Cao Bao is not to appear unless specified. Preserve exact faces, silhouette and palette.\nCharacter reference image 2 when supplied is general anchor: TOP RIGHT Guan Yu (green headwrap/robe, very long dark beard); BOTTOM LEFT Zhang Fei (strong rugged adult, black hair, short thick beard, red scarf, black/gold armor); BOTTOM RIGHT older clerk (black official cap, white/blue robe, short beard). The red general top left is Lü Bu and must NOT appear unless explicitly requested.\nImportant staging: Draw only the specified characters per frame. Five-finger hands, accurate gaze and spatial separation. No gore, no bare injuries, no corpses unless a peaceful fully clothed memorial pose specifically described. No invented battles, assassin, spying, or extra named characters. Anonymous messengers are simple brown/gray-clothed male soldiers. Sword after episode10-02 belongs to Zhang Fei, Liu Bei has NO same sword at waist.\nLOCATION AND CONTINUITY: 13winterduskLiuBeishouldersonlylooksoutoftenttowardLüBucampdirection;NOactualLüBu.14timepasses toremnantarmymeetingatwintercamp: ZhangFeikneelstoLiuBei,holds/wearsSAMEplaincharcoaloldgiftedswordas10;15LiuBeihandsteadiesZhangFeishoulder;16ZhangFeilowershead. LiuBeiNOgiftedsword. No CaoBao corpseorhanging.\nFRAMES:\nTOP LEFT label \"12-13\": 刘备肩部近景，军营方向虚焦. Action 刘备抬头望向吕布军营方向。. Continuity 刘备肩部以上抬头望帐外远营方向，不画吕布本人，不添复仇交战。.\nTOP RIGHT label \"12-14\": 张飞请罪中景，赠剑沿第10集同一把. Action 张飞跪到刘备面前。. Continuity 时间过渡到残军会合营地；张飞跪下请罪，腰间同第10集旧赠剑；曹豹死由台词交代，不演挂尸。.\nBOTTOM LEFT label \"12-15\": 刘备中近景. Action 刘备伸手扶住张飞肩头。. Continuity 刘备扶张飞的肩头，残军疲惫，刘备腰无该赠剑。.\nBOTTOM RIGHT label \"12-16\": 张飞低头近景. Action 张飞垂下头。. Continuity 遵循同页前镜时空和人物位置；对白只在后期添加。.\nSTRICT PROP OVERRIDE: Liu Bei carries NO sword, NO sheath, NO sword hilt at his waist or hands in any frame in this episode. Only his ordinary belt and armor skirt are there. His former sword has already been given to Zhang Fei.\nImage3 character reference sheet ONLY: LEFT Wuming young clean-shaven brown tied hair rough gray-brown clothing and OLD SHORTdagger; CENTER Jia elderly long gray-white beard,brownheadwrap,fur-edgedshoulder/singlegrayplate,bowandquiver; RIGHT Yi40s ruggedshortbrownmessyhair/brownstubble,patchedbrownleatherlayers. These are distinct faces. Wuming MUST NOT use the LiuBei/ChenDeng face, and wears no metalgeneralarmor. Winter-survival frames: all faces paler, visibly tired and weak with subtle gaunt cheek shadows, no bloody wounds, no beauty-smile. Warm light on skin remains subtle, stronger coldgraywinter light fromtentdoor.\nImage4 is the exact OLD SWORD prop reference in10-01/02/03 only: darkblack-brownscabbardwithplainageddarkpattern,roundbronze/goldfittingandgoldscabbardmouth,black-brownwrappedhiltwithbronzegoldcap. On ZhangFeionly, notLiuBei. Preserve sameprop; do notcopyotheroldbackground.",
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/武将与主簿锚图_v1.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/亲卫锚图_v1.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第10集/第01页_10-01至10-04_v1.jpg"
+      ],
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "page": 5,
+      "first": 17,
+      "last": 20,
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第12集/第05页_12-17至12-20_v2.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13415-d6cd-7971-a28f-93fe11bb30b7/exec-ebff98ef-bcf2-4097-9dfa-201a896e1bbe.jpg",
+      "version": 2,
+      "previous_versions": [
+        {
+          "page": 5,
+          "first": 17,
+          "last": 20,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第12集/第05页_12-17至12-20_v1.jpg",
+          "original_path": "/Users/arthurwang/.codex/generated_images/01a13415-d6cd-7971-a28f-93fe11bb30b7/exec-1e7001e9-9cbf-4a92-93c8-86ca31ae054c.jpg",
+          "version": 1,
+          "generator": "内置 ImageGen",
+          "prompt": "Use case: illustration-story. Asset: finished storyboard contact sheet for a Chinese Three Kingdoms short drama. Refined hand-painted Chinese 2D animation, clean detailed ink linework, textured fabrics and armor, cinematic natural lighting, mature dramatic faces, exactly match the character anchors. NOT pixel art, NOT photo, NOT 3D.\nLayout: Exactly FOUR independent portrait 9:16 frames arranged 2 x 2, reading top-left then top-right then bottom-left then bottom-right, equal size, thin black gutters, total sheet portrait 9:16. Each frame one coherent moment, no nested panels. Tiny clear white shot number in lower-left of each frame only. No Chinese lettering, captions, title, watermark, game UI. All paper surfaces blank for later typography.\nCharacter reference image 1: TOP LEFT Liu Bei (purple-black robe and dark armor, high tied hair crown, narrow black mustache and short goatee); TOP RIGHT Mi Zhu (about 35, visibly mature male, short mustache and chin beard, tall black ribbed official crown, white outer robe over blue/teal layers); BOTTOM RIGHT Chen Deng (brown tied hair without official hat, young clean face, beige robe, sage-gray collar, plum sash); BOTTOM LEFT Cao Bao is not to appear unless specified. Preserve exact faces, silhouette and palette.\nCharacter reference image 2 when supplied is general anchor: TOP RIGHT Guan Yu (green headwrap/robe, very long dark beard); BOTTOM LEFT Zhang Fei (strong rugged adult, black hair, short thick beard, red scarf, black/gold armor); BOTTOM RIGHT older clerk (black official cap, white/blue robe, short beard). The red general top left is Lü Bu and must NOT appear unless explicitly requested.\nImportant staging: Draw only the specified characters per frame. Five-finger hands, accurate gaze and spatial separation. No gore, no bare injuries, no corpses unless a peaceful fully clothed memorial pose specifically described. No invented battles, assassin, spying, or extra named characters. Anonymous messengers are simple brown/gray-clothed male soldiers. Sword after episode10-02 belongs to Zhang Fei, Liu Bei has NO same sword at waist.\nLOCATION AND CONTINUITY: Samewinterremnantarmymeetingcamp; anonymousmessengerstatesLüBuwordsbutLüBunotphysicallythere.17anonymoussoldierstopsbesideLiuBeiandZhangFei,18LiuBeiturnstomessenger,19ZhangFeiliftshead,20LiuBeiresolutelooksatZhangFei. ZhangFeihasOLDgiftedswordonly,LiuBeino sword.\nFRAMES:\nTOP LEFT label \"12-17\": 传令兵中近景. Action 传令兵在两人身侧停下。. Continuity 匿名传令兵在刘张侧面停步，只递传话，不把吕布补进画面。.\nTOP RIGHT label \"12-18\": 刘备侧面中近景. Action 刘备转身面向传令兵。. Continuity 遵循同页前镜时空和人物位置；对白只在后期添加。.\nBOTTOM LEFT label \"12-19\": 张飞近景. Action 张飞猛地抬头。. Continuity 遵循同页前镜时空和人物位置；对白只在后期添加。.\nBOTTOM RIGHT label \"12-20\": 刘备近景. Action 刘备看向张飞。. Continuity 遵循同页前镜时空和人物位置；对白只在后期添加。.\nSTRICT PROP OVERRIDE: Liu Bei carries NO sword, NO sheath, NO sword hilt at his waist or hands in any frame in this episode. Only his ordinary belt and armor skirt are there. His former sword has already been given to Zhang Fei.\nImage3 character reference sheet ONLY: LEFT Wuming young clean-shaven brown tied hair rough gray-brown clothing and OLD SHORTdagger; CENTER Jia elderly long gray-white beard,brownheadwrap,fur-edgedshoulder/singlegrayplate,bowandquiver; RIGHT Yi40s ruggedshortbrownmessyhair/brownstubble,patchedbrownleatherlayers. These are distinct faces. Wuming MUST NOT use the LiuBei/ChenDeng face, and wears no metalgeneralarmor. Winter-survival frames: all faces paler, visibly tired and weak with subtle gaunt cheek shadows, no bloody wounds, no beauty-smile. Warm light on skin remains subtle, stronger coldgraywinter light fromtentdoor.",
+          "referenced_image_paths": [
+            "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+            "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/武将与主簿锚图_v1.jpg",
+            "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/亲卫锚图_v1.jpg"
+          ]
+        }
+      ],
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: precise-object-edit. Edit image1only, preserve layoutandmatureChinese2Dillustrationstyle.\nChange ONLY the anonymous MESSENGER identity inTOPLEFT12-17 andTOPRIGHT12-18: he must NOT be the deadyoungguardWuming. Give messenger visibly DIFFERENT40-year-oldweatheredface withbrownshortstubble,shortbrownhairmostlycoveredbymutedGRAYclothheadwrap, plainGRAY-bluecoarse soldierjerkininsteadofWumingbrownneckwrap, NOshortdaggeratbelt. Preserve LiuBeiactor, messengerexactposes,gazes,handsandallbackgrounds. Keep BOTTOMLEFT12-19andBOTTOMRIGHT12-20completelyunchanged. Do notaddLüBuoranydeadguard.\nNo new captions,watermarks,gore ormodernobjects.",
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第12集/第05页_12-17至12-20_v1.jpg"
+      ],
+      "size": [
+        941,
+        1672
+      ]
+    },
+    {
+      "page": 6,
+      "first": 21,
+      "last": 21,
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第12集/第06页_12-21_v2.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13415-d6cd-7971-a28f-93fe11bb30b7/exec-d4b38423-cc05-4ebf-b9e7-704928ad9083.jpg",
+      "version": 2,
+      "previous_versions": [
+        {
+          "page": 6,
+          "first": 21,
+          "last": 21,
+          "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第12集/第06页_12-21_v1.jpg",
+          "original_path": "/Users/arthurwang/.codex/generated_images/01a13415-d6cd-7971-a28f-93fe11bb30b7/exec-68545f41-c40f-48a5-8054-419424cecb6a.jpg",
+          "version": 1,
+          "generator": "内置 ImageGen",
+          "prompt": "Use case: illustration-story. Asset: finished storyboard contact sheet for a Chinese Three Kingdoms short drama. Refined hand-painted Chinese 2D animation, clean detailed ink linework, textured fabrics and armor, cinematic natural lighting, mature dramatic faces, exactly match the character anchors. NOT pixel art, NOT photo, NOT 3D.\nLayout: ONE SINGLE FULL portrait9:16frame, notcontactsheet, thinblackedge. Tinyclearwhiteshotnumberlower-left only. NoChinese lettering,no captions,title,watermarkorUI;paperblank.\nCharacter reference image1: TOP LEFT Liu Bei (purple-black robe and dark armor, high tied hair crown, narrow black mustache and short goatee); TOP RIGHT Mi Zhu (about 35, visibly mature male, short mustache and chin beard, tall black ribbed official crown, white outer robe over blue/teal layers); BOTTOM RIGHT Chen Deng (brown tied hair without official hat, young clean face, beige robe, sage-gray collar, plum sash); BOTTOM LEFT Cao Bao is not to appear unless specified. Preserve exact faces, silhouette and palette.\nCharacter reference image 2 when supplied is general anchor: TOP RIGHT Guan Yu (green headwrap/robe, very long dark beard); BOTTOM LEFT Zhang Fei (strong rugged adult, black hair, short thick beard, red scarf, black/gold armor); BOTTOM RIGHT older clerk (black official cap, white/blue robe, short beard). The red general top left is Lü Bu and must NOT appear unless explicitly requested.\nImportant staging: Draw only the specified characters per frame. Five-finger hands, accurate gaze and spatial separation. No gore, no bare injuries, no corpses unless a peaceful fully clothed memorial pose specifically described. No invented battles, assassin, spying, or extra named characters. Anonymous messengers are simple brown/gray-clothed male soldiers. Sword after episode10-02 belongs to Zhang Fei, Liu Bei has NO same sword at waist.\nLOCATION AND CONTINUITY: ONEportrait9:16singleframeONLY12-21. BackviewLiuBeiwalkstowardXiaopeicastlegate,distantcitybasedonlastcityreference:red/brownrooftops,crossedcanalsandquietmountainbackdrop. Smalldefeatedremnantarmysilhouettes,nottriumphalparade. NOdeadguardsasfollowers. LiuBeipurplerobe,nooldgiftedsword. Quietwinterdusk.\nFRAMES:\nSINGLE FRAME label \"12-21\": 刘备背影与小沛城轮廓，原作城池二维转绘. Action 刘备迈向小沛城门方向。. Continuity 刘备背影迈向小沛城门，残军稀疏，按原作小沛城池屋顶与山水轮廓转绘；无凯旋、无名不可作现实随从。.\nSTRICT PROP OVERRIDE: Liu Bei carries NO sword, NO sheath, NO sword hilt at his waist or hands in any frame in this episode. Only his ordinary belt and armor skirt are there. His former sword has already been given to Zhang Fei.\nImage3 character reference sheet ONLY: LEFT Wuming young clean-shaven brown tied hair rough gray-brown clothing and OLD SHORTdagger; CENTER Jia elderly long gray-white beard,brownheadwrap,fur-edgedshoulder/singlegrayplate,bowandquiver; RIGHT Yi40s ruggedshortbrownmessyhair/brownstubble,patchedbrownleatherlayers. These are distinct faces. Wuming MUST NOT use the LiuBei/ChenDeng face, and wears no metalgeneralarmor. Winter-survival frames: all faces paler, visibly tired and weak with subtle gaunt cheek shadows, no bloody wounds, no beauty-smile. Warm light on skin remains subtle, stronger coldgraywinter light fromtentdoor.",
+          "referenced_image_paths": [
+            "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+            "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/武将与主簿锚图_v1.jpg",
+            "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/亲卫锚图_v1.jpg",
+            "/Users/arthurwang/Desktop/threekindom/Asset/人物/小沛城池.jpg"
+          ]
+        }
+      ],
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: precise-object-edit. Edit image1only, preserve layoutandmatureChinese2Dillustrationstyle.\nChange ONLY foreground PEOPLE/PROPS, preserving exactbeautifulwinterXiaopeicity,bridge,mountains,canal,sunset,cameraandsmallmiddistanceanonymousarmysilhouettes. REMOVE ALL THREE deadguards walkingbesideLiuBei: the youngdaggerguard on LEFT, the elderlylongwhitebeard/headwrap/archer on RIGHT, andbrownshorthairedspearman FAR RIGHT. They are ALL DEAD and must NOT physicallyappear. Fill theirareas naturally with emptysnowyroad and modestdistantanonymoussoldiersONLY atmiddistance (no newforegroundhero). Preserve LiuBeicenterbackview exactlybutREMOVEoldblack/goldSWORDandSCABBARDfromhisLEFTrearhip (visiblelongblackgoldangledpropbelowbelt): replacewithordinarypurplerobe/armorskirt. LiuBei walks ALONE in foreground,no sword atanywaist, andthefallenmenarenotinthisscene. Keeptiny12-21number andallothercolorsunchanged.\nNo new captions,watermarks,gore ormodernobjects.",
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第12集/第06页_12-21_v1.jpg"
+      ],
+      "size": [
+        941,
+        1672
+      ]
+    }
+  ]
+}

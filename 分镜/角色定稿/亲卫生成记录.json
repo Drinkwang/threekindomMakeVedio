@@ -1,0 +1,13 @@
+{
+  "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/亲卫锚图_v1.jpg",
+  "original_path": "/Users/arthurwang/.codex/generated_images/01a13415-d6cd-7971-a28f-93fe11bb30b7/exec-ffb2fbff-f47f-4415-accf-a89535bd6e7d.jpg",
+  "prompt": "Use case: illustration-story. Generate a shared character anchor reference sheet for an ancient Chinese Three Kingdoms short drama. ONE horizontal sheet split into exactly THREE equal portrait 9:16 panels left-to-right with thin dark gutters. No text, no labels.\nImage 1 is the FINAL STYLE anchor: match its detailed hand-painted Chinese 2D animation, rich textured fabric, precise clean linework, warm cinematic light. Image 2 only locks the identity and costumes of the THREE guards shown in its LOWER LEFT panel. Image 3 locks the old archer's clothing; Image 4 locks the spearman's clothing. Do not reproduce pixels: refined 2D illustrated animation matching image 1.\nLEFT: Wuming, young 20s male, dark-brown high tied hair, clean youthful face with sharp brows, rough faded gray-brown crossed coarse-cloth robe, simple leather belt and wraps. OLD SHORT DAGGER at belt, no silver armor, no cape, no spear. Neutral alert expression, standing three-quarter waist-to-knee.\nCENTER: veteran Jia, elderly 60s male with long gray-white beard, weathered gentle resolute face, brown fabric head wrap, ragged fur-edged brown coarse layers, a SINGLE gray shoulder plate, old bow and quiver. Healthy, no wounds. Eagle-head ring on RIGHT hand is small plain metal ring with eagle-head motif, no elaborate oversized jewelry.\nRIGHT: veteran Yi, 40s male, short messy brown hair, rugged face with short brown stubble, old patched brown leather armor over coarse clothing, long wooden spear held upright. Healthy and alert, no wounds.\nAll three in an ordinary camp on dry earth, simple muted canvas background, softly blurred. Distinct age, faces and gear, not heroic ornate generals. Correct anatomy, 5-finger hands. No blood, no injuries, no coffin, no swords except Wuming's short dagger, no extra characters, no watermarks.",
+  "referenced_image_paths": [
+    "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+    "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/第02集/第04页_02-13至02-16_v1.jpg",
+    "/Users/arthurwang/Desktop/threekindom/Asset/人物/老兵甲.jpg",
+    "/Users/arthurwang/Desktop/threekindom/Asset/人物/老兵乙.jpg"
+  ],
+  "generator": "内置 ImageGen",
+  "date": "2026-10-13"
+}

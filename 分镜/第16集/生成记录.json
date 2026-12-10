@@ -1,0 +1,163 @@
+{
+  "episode": 16,
+  "title": "金杯共饮，白刃不饶",
+  "date": "2026-10-13",
+  "scope": "16-01至16-21共21个剧情镜头，6页；16-22实机片尾待录屏，未生成。",
+  "sheets": [
+    {
+      "episode": 16,
+      "title": "金杯共饮，白刃不饶",
+      "page": 1,
+      "first": 1,
+      "last": 4,
+      "version": 1,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: illustration-story. Asset type: GAME-FAITHFUL final color storyboard.\nStyle: match final character reference sheets EXACTLY, fine Chinese2D drawing, crisp linework and delicate material grain, warm wood/gray-violet shadows, cinematic natural illumination, no live action/3D/watercolor or coarse pixel blocks.\nMain reference sheet: upper-left Liu Bei adult mustache/short beard, purple-black layered attire and tied crown; upper-right Mi Zhu mature mid30s thin mustache/chin beard, high black ribbed crown white-gray/blue-teal robe; lower-left Cao Bao young clean-shaven red-haired military man with proud cool eyes and smug faint smile, black-gold armor/teal scarf; lower-right Chen Deng hatless brown hair beige/sage/plum.\nSupporting reference sheet: upper-left middle-age Cao Cao40s, squarer mature face thicker mustache/longer tapered beard, layered deep CRIMSON RED OFFICIAL ROBES/crown; upper-right Xiahou Dun broad warrior face both eyes visible, teal/dark armor/gold shoulders; lower-left Guo Jia young male scholar navy-purple/gold robe/feather fan; lower-right Ji Ling older long-bearded red helmet/red cape/dark armor.\nMartial reference sheet if supplied: upper-left Lu Bu silver-gray armor/red edges/high tied dark crown; upper-right Guan Yu green head cloth/robe long black beard; lower-left Zhang Fei brown rough hair gray armor/red cloth; lower-right older chief clerk black official hat, cream-white/blue collar short beard.\nUse ONLY actors required in the specific shot. References not cast invitations. Each frame ONE principal action, separate scenes/light as specified, credible hands/props/perspective. No text/labels/shotIDs/dialogue/captions/UI/watermark. All paper and flag name areas BLANK for correct post-typesetting. Never add battles/deaths/gore/new conspiracies/actors. Exact original action and sequence, no real-game CTA imitation.\nLayout: tall portrait9:16 sheet EXACTLY4 equal portrait9:16 frames2x2, thin charcoal gutters, top-left/right thenbottom-left/right.\nEP16 PAGE1\n01-02 present samewineDAY.03-08 FLASHBACK rainyNIGHTLuoyang, younger Cao GOLD-WHITE armor/robes original, not older darkrobedCao; youngLiu samecoreface slightlyyounger purple. Original streetarchitecture/lanternlayout, no corpses/bloodcopied. Threatening silhouettes only,05 singledeflection,06 offeredhand,07 clasp,08 twobacksleave.09 returnspresent samecups/stove/day. Liu relaxes NEW hilt, doesn'tattack.10-17 Cao givespath,Liu leavesALIVE unpursued.18 afterword paper-map abstract emptylocator for postChibi label, not actual battle.19-21 backSAMEday afterLiu gone: GuoJia arrivesONLYNOW, no earlierGuo. No new pursuit/plot.\nTOP LEFT plannedID16-01(doNOTprint): location=许都酒宴·日;camera=曹操近景;VISIBLE ACTION=曹操坐着，等刘备回应。;emotion context ONLY,DO NOT typeset=曹操：动手吧。;required asset actors=caocao\nTOP RIGHT plannedID16-02(doNOTprint): location=许都酒宴·日;camera=刘备眼部特写;VISIBLE ACTION=刘备的目光短暂失焦。;emotion context ONLY,DO NOT typeset=silent;required asset actors=liubei2\nBOTTOM LEFT plannedID16-03(doNOTprint): location=洛阳街巷·雨夜;camera=巷口中景;VISIBLE ACTION=刺客的影子堵住巷口。;emotion context ONLY,DO NOT typeset=silent;required asset actors=luoyang\nBOTTOM RIGHT plannedID16-04(doNOTprint): location=洛阳街巷·雨夜;camera=年轻曹操近景;VISIBLE ACTION=年轻曹操背靠墙角。;emotion context ONLY,DO NOT typeset=silent;required asset actors=caocao_young,luoyang\nREFERENCE ROLES in exact order: Image1 统一角色锚图_定稿.jpg; Image2 曹夏郭纪锚图_红袍定稿.jpg; Image3 年轻曹操锚图_v1.jpg; Image4 青梅煮酒.jpg; Image5 洛阳街头.jpg. Each scene backdrop only where applicable; never copy whole cast.",
+      "asset_ids": [
+        "caocao",
+        "liubei2",
+        "luoyang",
+        "caocao_young"
+      ],
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/曹夏郭纪锚图_红袍定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/年轻曹操锚图_v1.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/青梅煮酒.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/洛阳街头.jpg"
+      ],
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第16集/第01页_16-01至16-04_v1.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-1a25bbcd-f46a-44f2-8464-19e66fdc10e5.jpg"
+    },
+    {
+      "episode": 16,
+      "title": "金杯共饮，白刃不饶",
+      "page": 2,
+      "first": 5,
+      "last": 8,
+      "version": 1,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: illustration-story. Asset type: GAME-FAITHFUL final color storyboard.\nStyle: match final character reference sheets EXACTLY, fine Chinese2D drawing, crisp linework and delicate material grain, warm wood/gray-violet shadows, cinematic natural illumination, no live action/3D/watercolor or coarse pixel blocks.\nMain reference sheet: upper-left Liu Bei adult mustache/short beard, purple-black layered attire and tied crown; upper-right Mi Zhu mature mid30s thin mustache/chin beard, high black ribbed crown white-gray/blue-teal robe; lower-left Cao Bao young clean-shaven red-haired military man with proud cool eyes and smug faint smile, black-gold armor/teal scarf; lower-right Chen Deng hatless brown hair beige/sage/plum.\nSupporting reference sheet: upper-left middle-age Cao Cao40s, squarer mature face thicker mustache/longer tapered beard, layered deep CRIMSON RED OFFICIAL ROBES/crown; upper-right Xiahou Dun broad warrior face both eyes visible, teal/dark armor/gold shoulders; lower-left Guo Jia young male scholar navy-purple/gold robe/feather fan; lower-right Ji Ling older long-bearded red helmet/red cape/dark armor.\nMartial reference sheet if supplied: upper-left Lu Bu silver-gray armor/red edges/high tied dark crown; upper-right Guan Yu green head cloth/robe long black beard; lower-left Zhang Fei brown rough hair gray armor/red cloth; lower-right older chief clerk black official hat, cream-white/blue collar short beard.\nUse ONLY actors required in the specific shot. References not cast invitations. Each frame ONE principal action, separate scenes/light as specified, credible hands/props/perspective. No text/labels/shotIDs/dialogue/captions/UI/watermark. All paper and flag name areas BLANK for correct post-typesetting. Never add battles/deaths/gore/new conspiracies/actors. Exact original action and sequence, no real-game CTA imitation.\nLayout: tall portrait9:16 sheet EXACTLY4 equal portrait9:16 frames2x2, thin charcoal gutters, top-left/right thenbottom-left/right.\nEP16 PAGE2\n01-02 present samewineDAY.03-08 FLASHBACK rainyNIGHTLuoyang, younger Cao GOLD-WHITE armor/robes original, not older darkrobedCao; youngLiu samecoreface slightlyyounger purple. Original streetarchitecture/lanternlayout, no corpses/bloodcopied. Threatening silhouettes only,05 singledeflection,06 offeredhand,07 clasp,08 twobacksleave.09 returnspresent samecups/stove/day. Liu relaxes NEW hilt, doesn'tattack.10-17 Cao givespath,Liu leavesALIVE unpursued.18 afterword paper-map abstract emptylocator for postChibi label, not actual battle.19-21 backSAMEday afterLiu gone: GuoJia arrivesONLYNOW, no earlierGuo. No new pursuit/plot.\nTOP LEFT plannedID16-05(doNOTprint): location=洛阳街巷·雨夜;camera=兵器局部;VISIBLE ACTION=刘备的剑挡开来袭刀锋。;emotion context ONLY,DO NOT typeset=silent;required asset actors=liubei,sword\nTOP RIGHT plannedID16-06(doNOTprint): location=洛阳街巷·雨夜;camera=刘备半身近景;VISIBLE ACTION=刘备伸出手。;emotion context ONLY,DO NOT typeset=刘备：孟德，快走……;required asset actors=liubei,luoyang\nBOTTOM LEFT plannedID16-07(doNOTprint): location=洛阳街巷·雨夜;camera=双手特写;VISIBLE ACTION=曹操握住刘备的手。;emotion context ONLY,DO NOT typeset=silent;required asset actors=liubei,caocao_young\nBOTTOM RIGHT plannedID16-08(doNOTprint): location=洛阳街巷·雨夜;camera=背影中远景;VISIBLE ACTION=两人并肩离开巷口。;emotion context ONLY,DO NOT typeset=silent;required asset actors=liubei,caocao_young,luoyang\nREFERENCE ROLES in exact order: Image1 统一角色锚图_定稿.jpg; Image2 年轻曹操锚图_v1.jpg; Image3 洛阳街头.jpg. Each scene backdrop only where applicable; never copy whole cast.",
+      "asset_ids": [
+        "liubei",
+        "sword",
+        "luoyang",
+        "caocao_young"
+      ],
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/年轻曹操锚图_v1.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/洛阳街头.jpg"
+      ],
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第16集/第02页_16-05至16-08_v1.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-16a987e8-9852-47be-8fd0-5616c575286a.jpg"
+    },
+    {
+      "episode": 16,
+      "title": "金杯共饮，白刃不饶",
+      "page": 3,
+      "first": 9,
+      "last": 12,
+      "version": 2,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: illustration-story. Asset type: GAME-FAITHFUL final color storyboard.\nStyle: match final character reference sheets EXACTLY, fine Chinese2D drawing, crisp linework and delicate material grain, warm wood/gray-violet shadows, cinematic natural illumination, no live action/3D/watercolor or coarse pixel blocks.\nMain reference sheet: upper-left Liu Bei adult mustache/short beard, purple-black layered attire and tied crown; upper-right Mi Zhu mature mid30s thin mustache/chin beard, high black ribbed crown white-gray/blue-teal robe; lower-left Cao Bao young clean-shaven red-haired military man with proud cool eyes and smug faint smile, black-gold armor/teal scarf; lower-right Chen Deng hatless brown hair beige/sage/plum.\nSupporting reference sheet: upper-left middle-age Cao Cao40s, squarer mature face thicker mustache/longer tapered beard, layered deep CRIMSON RED OFFICIAL ROBES/crown; upper-right Xiahou Dun broad warrior face both eyes visible, teal/dark armor/gold shoulders; lower-left Guo Jia young male scholar navy-purple/gold robe/feather fan; lower-right Ji Ling older long-bearded red helmet/red cape/dark armor.\nMartial reference sheet if supplied: upper-left Lu Bu silver-gray armor/red edges/high tied dark crown; upper-right Guan Yu green head cloth/robe long black beard; lower-left Zhang Fei brown rough hair gray armor/red cloth; lower-right older chief clerk black official hat, cream-white/blue collar short beard.\nUse ONLY actors required in the specific shot. References not cast invitations. Each frame ONE principal action, separate scenes/light as specified, credible hands/props/perspective. No text/labels/shotIDs/dialogue/captions/UI/watermark. All paper and flag name areas BLANK for correct post-typesetting. Never add battles/deaths/gore/new conspiracies/actors. Exact original action and sequence, no real-game CTA imitation.\nLayout: tall portrait9:16 sheet EXACTLY4 equal portrait9:16 frames2x2, thin charcoal gutters, top-left/right thenbottom-left/right.\nEP16 PAGE3\n01-02 present samewineDAY.03-08 FLASHBACK rainyNIGHTLuoyang, younger Cao GOLD-WHITE armor/robes original, not older darkrobedCao; youngLiu samecoreface slightlyyounger purple. Original streetarchitecture/lanternlayout, no corpses/bloodcopied. Threatening silhouettes only,05 singledeflection,06 offeredhand,07 clasp,08 twobacksleave.09 returnspresent samecups/stove/day. Liu relaxes NEW hilt, doesn'tattack.10-17 Cao givespath,Liu leavesALIVE unpursued.18 afterword paper-map abstract emptylocator for postChibi label, not actual battle.19-21 backSAMEday afterLiu gone: GuoJia arrivesONLYNOW, no earlierGuo. No new pursuit/plot.\nTOP LEFT plannedID16-09(doNOTprint): location=许都酒宴·日;camera=剑柄特写;VISIBLE ACTION=握紧剑柄的手缓缓松开。;emotion context ONLY,DO NOT typeset=silent;required asset actors=liubei2,sword\nTOP RIGHT plannedID16-10(doNOTprint): location=许都酒宴·日;camera=曹操近景;VISIBLE ACTION=曹操望向刘备，轻叹。;emotion context ONLY,DO NOT typeset=曹操：既不动手，也不联手，那便走吧。;required asset actors=caocao\nBOTTOM LEFT plannedID16-11(doNOTprint): location=许都酒宴·日;camera=刘备近景;VISIBLE ACTION=刘备抬眼，没有回避曹操。;emotion context ONLY,DO NOT typeset=刘备：他日沙场相逢，还会饶我一命吗？;required asset actors=liubei2\nBOTTOM RIGHT plannedID16-12(doNOTprint): location=许都酒宴·日;camera=曹操特写;VISIBLE ACTION=曹操轻轻摇头。;emotion context ONLY,DO NOT typeset=曹操：再也不会了。今日已是最后一次。;required asset actors=caocao\nREFERENCE ROLES in exact order: Image1 统一角色锚图_定稿.jpg; Image2 曹夏郭纪锚图_红袍定稿.jpg; Image3 青梅煮酒.jpg. Each scene backdrop only where applicable; never copy whole cast.",
+      "asset_ids": [
+        "liubei2",
+        "sword",
+        "caocao"
+      ],
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/曹夏郭纪锚图_红袍定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/青梅煮酒.jpg"
+      ],
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第16集/第03页_16-09至16-12_v2.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-0edd2e7b-cba6-41d1-82e8-f451be963cb5.jpg",
+      "final_edit": {
+        "prompt": "Use case: precise-object-edit. Image1 fourframes. Change ONLY TOP LEFT16-09 sword metal fittings/hilt guard/pommel from GOLD to SILVER, and keep scabbard black. This is Liu's NEW silverfitting sword like episode15, distinct from oldgold sword gifted to ZhangFei. Preserve relaxed hand, all belt/gold clothing fittings, and all other3 frames. Preserve exact original illustration rendering, anatomy except specified hand, grid/frames, identities and all unmentioned details. No new text/actor/event.",
+        "referenced_image_paths": [
+          "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第16集/第03页_16-09至16-12_v1.jpg"
+        ]
+      }
+    },
+    {
+      "episode": 16,
+      "title": "金杯共饮，白刃不饶",
+      "page": 4,
+      "first": 13,
+      "last": 16,
+      "version": 2,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: illustration-story. Asset type: GAME-FAITHFUL final color storyboard.\nStyle: match final character reference sheets EXACTLY, fine Chinese2D drawing, crisp linework and delicate material grain, warm wood/gray-violet shadows, cinematic natural illumination, no live action/3D/watercolor or coarse pixel blocks.\nMain reference sheet: upper-left Liu Bei adult mustache/short beard, purple-black layered attire and tied crown; upper-right Mi Zhu mature mid30s thin mustache/chin beard, high black ribbed crown white-gray/blue-teal robe; lower-left Cao Bao young clean-shaven red-haired military man with proud cool eyes and smug faint smile, black-gold armor/teal scarf; lower-right Chen Deng hatless brown hair beige/sage/plum.\nSupporting reference sheet: upper-left middle-age Cao Cao40s, squarer mature face thicker mustache/longer tapered beard, layered deep CRIMSON RED OFFICIAL ROBES/crown; upper-right Xiahou Dun broad warrior face both eyes visible, teal/dark armor/gold shoulders; lower-left Guo Jia young male scholar navy-purple/gold robe/feather fan; lower-right Ji Ling older long-bearded red helmet/red cape/dark armor.\nMartial reference sheet if supplied: upper-left Lu Bu silver-gray armor/red edges/high tied dark crown; upper-right Guan Yu green head cloth/robe long black beard; lower-left Zhang Fei brown rough hair gray armor/red cloth; lower-right older chief clerk black official hat, cream-white/blue collar short beard.\nUse ONLY actors required in the specific shot. References not cast invitations. Each frame ONE principal action, separate scenes/light as specified, credible hands/props/perspective. No text/labels/shotIDs/dialogue/captions/UI/watermark. All paper and flag name areas BLANK for correct post-typesetting. Never add battles/deaths/gore/new conspiracies/actors. Exact original action and sequence, no real-game CTA imitation.\nLayout: tall portrait9:16 sheet EXACTLY4 equal portrait9:16 frames2x2, thin charcoal gutters, top-left/right thenbottom-left/right.\nEP16 PAGE4\n01-02 present samewineDAY.03-08 FLASHBACK rainyNIGHTLuoyang, younger Cao GOLD-WHITE armor/robes original, not older darkrobedCao; youngLiu samecoreface slightlyyounger purple. Original streetarchitecture/lanternlayout, no corpses/bloodcopied. Threatening silhouettes only,05 singledeflection,06 offeredhand,07 clasp,08 twobacksleave.09 returnspresent samecups/stove/day. Liu relaxes NEW hilt, doesn'tattack.10-17 Cao givespath,Liu leavesALIVE unpursued.18 afterword paper-map abstract emptylocator for postChibi label, not actual battle.19-21 backSAMEday afterLiu gone: GuoJia arrivesONLYNOW, no earlierGuo. No new pursuit/plot.\nTOP LEFT plannedID16-13(doNOTprint): location=许都酒宴·日;camera=酒杯前景／曹操中景;VISIBLE ACTION=曹操把酒杯放回桌上。;emotion context ONLY,DO NOT typeset=曹操：金杯共汝饮，白刃不相饶。;required asset actors=caocao,cup\nTOP RIGHT plannedID16-14(doNOTprint): location=许都酒宴·日;camera=刘备近景;VISIBLE ACTION=刘备向曹操拱手。;emotion context ONLY,DO NOT typeset=刘备：若他日相逢，备亦愿留你一命。;required asset actors=liubei2\nBOTTOM LEFT plannedID16-15(doNOTprint): location=许都酒宴·日;camera=双人中景;VISIBLE ACTION=曹操站起，留出离席通道。;emotion context ONLY,DO NOT typeset=曹操：当年你救我，今日放你，两清了。;required asset actors=caocao,liubei2,wine\nBOTTOM RIGHT plannedID16-16(doNOTprint): location=许都酒宴·日;camera=刘备特写;VISIBLE ACTION=刘备最后看曹操一眼。;emotion context ONLY,DO NOT typeset=刘备：孟德，珍重。;required asset actors=liubei2\nREFERENCE ROLES in exact order: Image1 统一角色锚图_定稿.jpg; Image2 曹夏郭纪锚图_红袍定稿.jpg; Image3 青梅煮酒.jpg. Each scene backdrop only where applicable; never copy whole cast.",
+      "asset_ids": [
+        "caocao",
+        "cup",
+        "liubei2",
+        "wine"
+      ],
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/曹夏郭纪锚图_红袍定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/青梅煮酒.jpg"
+      ],
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第16集/第04页_16-13至16-16_v2.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-03e65242-b8f1-49ed-8dce-256fe2c63306.jpg",
+      "final_edit": {
+        "prompt": "Use case: precise-object-edit. Image1 fourframes. For PURPLE-CLOTH Liu Bei ONLY, change any visible sword hilt/guard/scabbard fittings in TOP RIGHT16-14 and BOTTOM LEFT16-15 from gold to SILVER, blackscabbard, matching his NEW sword from15. Do not change goldbelt ornaments/roundchest pins. Keep Cao REDROBES and his own sword untouched, all faces/poses/table/background unchanged. Preserve exact original illustration rendering, anatomy except specified hand, grid/frames, identities and all unmentioned details. No new text/actor/event.",
+        "referenced_image_paths": [
+          "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第16集/第04页_16-13至16-16_v1.jpg"
+        ]
+      }
+    },
+    {
+      "episode": 16,
+      "title": "金杯共饮，白刃不饶",
+      "page": 5,
+      "first": 17,
+      "last": 20,
+      "version": 2,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: illustration-story. Asset type: GAME-FAITHFUL final color storyboard.\nStyle: match final character reference sheets EXACTLY, fine Chinese2D drawing, crisp linework and delicate material grain, warm wood/gray-violet shadows, cinematic natural illumination, no live action/3D/watercolor or coarse pixel blocks.\nMain reference sheet: upper-left Liu Bei adult mustache/short beard, purple-black layered attire and tied crown; upper-right Mi Zhu mature mid30s thin mustache/chin beard, high black ribbed crown white-gray/blue-teal robe; lower-left Cao Bao young clean-shaven red-haired military man with proud cool eyes and smug faint smile, black-gold armor/teal scarf; lower-right Chen Deng hatless brown hair beige/sage/plum.\nSupporting reference sheet: upper-left middle-age Cao Cao40s, squarer mature face thicker mustache/longer tapered beard, layered deep CRIMSON RED OFFICIAL ROBES/crown; upper-right Xiahou Dun broad warrior face both eyes visible, teal/dark armor/gold shoulders; lower-left Guo Jia young male scholar navy-purple/gold robe/feather fan; lower-right Ji Ling older long-bearded red helmet/red cape/dark armor.\nMartial reference sheet if supplied: upper-left Lu Bu silver-gray armor/red edges/high tied dark crown; upper-right Guan Yu green head cloth/robe long black beard; lower-left Zhang Fei brown rough hair gray armor/red cloth; lower-right older chief clerk black official hat, cream-white/blue collar short beard.\nUse ONLY actors required in the specific shot. References not cast invitations. Each frame ONE principal action, separate scenes/light as specified, credible hands/props/perspective. No text/labels/shotIDs/dialogue/captions/UI/watermark. All paper and flag name areas BLANK for correct post-typesetting. Never add battles/deaths/gore/new conspiracies/actors. Exact original action and sequence, no real-game CTA imitation.\nLayout: tall portrait9:16 sheet EXACTLY4 equal portrait9:16 frames2x2, thin charcoal gutters, top-left/right thenbottom-left/right.\nEP16 PAGE5\n01-02 present samewineDAY.03-08 FLASHBACK rainyNIGHTLuoyang, younger Cao GOLD-WHITE armor/robes original, not older darkrobedCao; youngLiu samecoreface slightlyyounger purple. Original streetarchitecture/lanternlayout, no corpses/bloodcopied. Threatening silhouettes only,05 singledeflection,06 offeredhand,07 clasp,08 twobacksleave.09 returnspresent samecups/stove/day. Liu relaxes NEW hilt, doesn'tattack.10-17 Cao givespath,Liu leavesALIVE unpursued.18 afterword paper-map abstract emptylocator for postChibi label, not actual battle.19-21 backSAMEday afterLiu gone: GuoJia arrivesONLYNOW, no earlierGuo. No new pursuit/plot.\nTOP LEFT plannedID16-17(doNOTprint): location=许都酒宴·日;camera=背影中景;VISIBLE ACTION=刘备跨过门槛离去。;emotion context ONLY,DO NOT typeset=silent;required asset actors=liubei2,wine\nTOP RIGHT plannedID16-18(doNOTprint): location=原作后记;camera=地图局部;VISIBLE ACTION=地图标线落在赤壁。;emotion context ONLY,DO NOT typeset=旁白：此后，两人终成赤壁之敌。;required asset actors=map\nBOTTOM LEFT plannedID16-19(doNOTprint): location=许都·散席后;camera=曹操近景;VISIBLE ACTION=曹操转向后来到场的郭嘉。;emotion context ONLY,DO NOT typeset=曹操：奉孝，连你也劝我杀刘备？;required asset actors=caocao,guojia\nBOTTOM RIGHT plannedID16-20(doNOTprint): location=许都·散席后;camera=曹操近景;VISIBLE ACTION=曹操看着刘备离去的方向。;emotion context ONLY,DO NOT typeset=曹操：昔年他救过我。今日放他，恩义两清。;required asset actors=caocao\nREFERENCE ROLES in exact order: Image1 统一角色锚图_定稿.jpg; Image2 曹夏郭纪锚图_红袍定稿.jpg; Image3 青梅煮酒.jpg. Each scene backdrop only where applicable; never copy whole cast.",
+      "asset_ids": [
+        "liubei2",
+        "wine",
+        "map",
+        "caocao",
+        "guojia"
+      ],
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/曹夏郭纪锚图_红袍定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/青梅煮酒.jpg"
+      ],
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第16集/第05页_16-17至16-20_v2.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-661b8c4d-d08a-429c-8f99-9f6d9c99a2e0.jpg",
+      "final_edit": {
+        "prompt": "Use case: precise-object-edit. Image1 fourframes. Change ONLY TOP LEFT16-17 departing Liu Bei's visible sword hilt/scabbard fittings at waist from gold to SILVER, blackscabbard, matching the NEW sword in episode15. His goldbelt staysgold. Preserve backpose, door/stove, all other3 frames including map and redrobed Cao/Guo exactly unchanged. Preserve exact original illustration rendering, anatomy except specified hand, grid/frames, identities and all unmentioned details. No new text/actor/event.",
+        "referenced_image_paths": [
+          "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第16集/第05页_16-17至16-20_v1.jpg"
+        ]
+      }
+    },
+    {
+      "episode": 16,
+      "title": "金杯共饮，白刃不饶",
+      "page": 6,
+      "first": 21,
+      "last": 21,
+      "version": 1,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: illustration-story. Asset type: GAME-FAITHFUL final color storyboard.\nStyle: match final character reference sheets EXACTLY, fine Chinese2D drawing, crisp linework and delicate material grain, warm wood/gray-violet shadows, cinematic natural illumination, no live action/3D/watercolor or coarse pixel blocks.\nMain reference sheet: upper-left Liu Bei adult mustache/short beard, purple-black layered attire and tied crown; upper-right Mi Zhu mature mid30s thin mustache/chin beard, high black ribbed crown white-gray/blue-teal robe; lower-left Cao Bao young clean-shaven red-haired military man with proud cool eyes and smug faint smile, black-gold armor/teal scarf; lower-right Chen Deng hatless brown hair beige/sage/plum.\nSupporting reference sheet: upper-left middle-age Cao Cao40s, squarer mature face thicker mustache/longer tapered beard, layered deep CRIMSON RED OFFICIAL ROBES/crown; upper-right Xiahou Dun broad warrior face both eyes visible, teal/dark armor/gold shoulders; lower-left Guo Jia young male scholar navy-purple/gold robe/feather fan; lower-right Ji Ling older long-bearded red helmet/red cape/dark armor.\nMartial reference sheet if supplied: upper-left Lu Bu silver-gray armor/red edges/high tied dark crown; upper-right Guan Yu green head cloth/robe long black beard; lower-left Zhang Fei brown rough hair gray armor/red cloth; lower-right older chief clerk black official hat, cream-white/blue collar short beard.\nUse ONLY actors required in the specific shot. References not cast invitations. Each frame ONE principal action, separate scenes/light as specified, credible hands/props/perspective. No text/labels/shotIDs/dialogue/captions/UI/watermark. All paper and flag name areas BLANK for correct post-typesetting. Never add battles/deaths/gore/new conspiracies/actors. Exact original action and sequence, no real-game CTA imitation.\nLayout: SINGLE portrait9:16 shot, no collage/inset/otherframe.\nEP16 PAGE6\n01-02 present samewineDAY.03-08 FLASHBACK rainyNIGHTLuoyang, younger Cao GOLD-WHITE armor/robes original, not older darkrobedCao; youngLiu samecoreface slightlyyounger purple. Original streetarchitecture/lanternlayout, no corpses/bloodcopied. Threatening silhouettes only,05 singledeflection,06 offeredhand,07 clasp,08 twobacksleave.09 returnspresent samecups/stove/day. Liu relaxes NEW hilt, doesn'tattack.10-17 Cao givespath,Liu leavesALIVE unpursued.18 afterword paper-map abstract emptylocator for postChibi label, not actual battle.19-21 backSAMEday afterLiu gone: GuoJia arrivesONLYNOW, no earlierGuo. No new pursuit/plot.\nSINGLE FRAME plannedID16-21(doNOTprint): location=许都·散席后;camera=郭嘉近景;VISIBLE ACTION=郭嘉拱手，神色坚定。;emotion context ONLY,DO NOT typeset=郭嘉：今日放的是刘备，来日要面对的，是天下。;required asset actors=guojia\nREFERENCE ROLES in exact order: Image1 统一角色锚图_定稿.jpg; Image2 曹夏郭纪锚图_红袍定稿.jpg; Image3 青梅煮酒.jpg. Each scene backdrop only where applicable; never copy whole cast.",
+      "asset_ids": [
+        "guojia"
+      ],
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/曹夏郭纪锚图_红袍定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/青梅煮酒.jpg"
+      ],
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第16集/第06页_16-21至16-21_v1.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-8bfbc130-e751-440b-a00a-fa0826280be8.jpg"
+    }
+  ]
+}

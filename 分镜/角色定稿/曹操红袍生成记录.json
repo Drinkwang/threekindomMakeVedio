@@ -1,0 +1,10 @@
+{
+  "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/曹夏郭纪锚图_红袍定稿.jpg",
+  "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-8463e43d-aa3a-4951-8182-91932023d87d.jpg",
+  "prompt": "Use case: precise-object-edit. Image1 is the FOUR-CHARACTER supporting continuity sheet.\nChange ONLY TOP LEFT middle-aged Cao Cao's clothing color. His outer robe, broad shoulder mantle and sleeve cloth must be unmistakably deep CRIMSON RED / oxblood-red, with darker red folds and restrained black/gold edging, not purple. Keep gray crossed inner collar, black formal crown, gold belt, facial identity/age/mustache/beard, pose, all garment shapes, lighting/background exactly unchanged.\nThe other THREE figures Xiahou Dun upper-right, Guo Jia lower-left and Ji Ling lower-right must remain completely unchanged. Young Cao Cao from the Luoyang FLASHBACK is a separate reference and must NOT be altered. Preserve all borders, scale, illustration style and textures. No new text or actor.",
+  "referenced_image_paths": [
+    "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/曹夏郭纪锚图_定稿.jpg"
+  ],
+  "generator": "内置 ImageGen",
+  "notes": "仅中年曹操红袍；回忆年轻曹操保持金甲白衣。"
+}

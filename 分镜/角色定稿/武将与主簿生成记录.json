@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-13",
+  "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/武将与主簿锚图_v1.jpg",
+  "original_path": "/Users/arthurwang/.codex/generated_images/01a13415-4698-7a11-9e82-17dc36358b54/exec-b2e0fc35-08ec-4fce-8fff-47036507bec9.jpg",
+  "generator": "内置 ImageGen",
+  "prompt": "Use case: illustration-story. Asset type: shared character identity anchor for Chinese historical drama. Produce a 2x2 grid, each cell a vertical waist-up character portrait, no text, slim dark gutters, overall portrait 9:16. Image 1 is STYLE ONLY: exquisite mature guofeng two dimensional painted animation, fine organic ink lines, nuanced skin, real fabric and plated armor, warm rim light, sophisticated restrained colors, exactly its rendering finish, NOT pixels, NOT photorealism. Images 2-5 are original game character clothing and silhouette references, one per cell. TOP LEFT Lu Bu: image2, commanding athletic adult man, silver gray layered armor, muted red borders, dark high-tied crown, long charcoal hair, assured penetrating eyes, restrained proud expression. TOP RIGHT Guan Yu: image3, mature imposing warrior, green headcloth with trailing ribbons, deep teal green robes, gold bronze round chest fitting, very long straight black beard and mustache, noble stern face. BOTTOM LEFT Zhang Fei: image4, formidable adult male general, brown tousled tied hair, tan skin, rugged adult facial planes, short beard stubble, gray scale breast armor, red waist sash and shoulder accents, intense bold eyes; do not make a child. BOTTOM RIGHT chief clerk: image5, older male bureaucrat age50, black square official hat, white cream layered robe blue vertical trim, short mustache and chin beard, grave intelligent face. Each has subdued mansion/camp background. Four DISTINCT identities, no swapping outfits, no Liu/Mi/Cao/Chen face copying. Preserve source colors and character silhouettes while bringing ALL four to same delicate mature animation quality as image1. No lettering or UI.",
+  "referenced_image_paths": [
+    "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+    "/Users/arthurwang/Desktop/threekindom/Asset/人物/吕布.jpg",
+    "/Users/arthurwang/Desktop/threekindom/Asset/人物/关羽open.jpg",
+    "/Users/arthurwang/Desktop/threekindom/Asset/人物/张飞open.jpg",
+    "/Users/arthurwang/Desktop/threekindom/Asset/人物/主簿.jpg"
+  ]
+}

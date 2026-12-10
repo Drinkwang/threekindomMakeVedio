@@ -1,0 +1,151 @@
+{
+  "episode": 14,
+  "title": "这一次，谁是棋子？",
+  "date": "2026-10-13",
+  "scope": "14-01至14-21共21个剧情镜头，6页；14-22实机片尾待录屏，未生成。",
+  "sheets": [
+    {
+      "episode": 14,
+      "title": "这一次，谁是棋子？",
+      "page": 1,
+      "first": 1,
+      "last": 4,
+      "version": 1,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: illustration-story. Asset type: GAME-FAITHFUL final color storyboard.\nStyle: match final character reference sheets EXACTLY, fine Chinese2D drawing, crisp linework and delicate material grain, warm wood/gray-violet shadows, cinematic natural illumination, no live action/3D/watercolor or coarse pixel blocks.\nMain reference sheet: upper-left Liu Bei adult mustache/short beard, purple-black layered attire and tied crown; upper-right Mi Zhu mature mid30s thin mustache/chin beard, high black ribbed crown white-gray/blue-teal robe; lower-left Cao Bao young clean-shaven red-haired military man with proud cool eyes and smug faint smile, black-gold armor/teal scarf; lower-right Chen Deng hatless brown hair beige/sage/plum.\nSupporting reference sheet: upper-left middle-age Cao Cao40s, squarer mature face thicker mustache/longer tapered beard, layered deep CRIMSON RED OFFICIAL ROBES/crown; upper-right Xiahou Dun broad warrior face both eyes visible, teal/dark armor/gold shoulders; lower-left Guo Jia young male scholar navy-purple/gold robe/feather fan; lower-right Ji Ling older long-bearded red helmet/red cape/dark armor.\nMartial reference sheet if supplied: upper-left Lu Bu silver-gray armor/red edges/high tied dark crown; upper-right Guan Yu green head cloth/robe long black beard; lower-left Zhang Fei brown rough hair gray armor/red cloth; lower-right older chief clerk black official hat, cream-white/blue collar short beard.\nUse ONLY actors required in the specific shot. References not cast invitations. Each frame ONE principal action, separate scenes/light as specified, credible hands/props/perspective. No text/labels/shotIDs/dialogue/captions/UI/watermark. All paper and flag name areas BLANK for correct post-typesetting. Never add battles/deaths/gore/new conspiracies/actors. Exact original action and sequence, no real-game CTA imitation.\nLayout: tall portrait9:16 sheet EXACTLY4 equal portrait9:16 frames2x2, thin charcoal gutters, top-left/right thenbottom-left/right.\nEP14 PAGE1\nXiahou ordinary sealed letter, no emperor. Horse legs07 no new chase.08-12 DAWN planning.13-16 local citydefense and CaoFLAG reinforcement, no duel.17-19 AFTER one-and-half-year timejump DAY Xiapi; bound LuBu lowershead, no execution shown.20-21 AFTER severalyears Xudu; sameLiu face, darkpurple robe, folded northletter, no prisonbars/manacles. Gifted old sword not returned.\nTOP LEFT plannedID14-01(doNOTprint): location=小沛府邸·日;camera=密信特写;VISIBLE ACTION=夏侯惇把密封书信放到刘备面前。;emotion context ONLY,DO NOT typeset=夏侯惇：曹公密信，亲启。;required asset actors=xiahou,letter\nTOP RIGHT plannedID14-02(doNOTprint): location=小沛府邸·日;camera=夏侯惇中景;VISIBLE ACTION=夏侯惇解下外披。;emotion context ONLY,DO NOT typeset=silent;required asset actors=xiahou,xiaopei\nBOTTOM LEFT plannedID14-03(doNOTprint): location=小沛府邸·日;camera=主簿近景;VISIBLE ACTION=主簿指向随行军官。;emotion context ONLY,DO NOT typeset=主簿：夏侯将军还带来吕布购马的消息。;required asset actors=zhubo,xiahou\nBOTTOM RIGHT plannedID14-04(doNOTprint): location=小沛府邸·日;camera=刘备手部近景;VISIBLE ACTION=刘备拆开封口。;emotion context ONLY,DO NOT typeset=silent;required asset actors=liubei,letter\nREFERENCE ROLES in exact order: Image1 统一角色锚图_定稿.jpg; Image2 曹夏郭纪锚图_红袍定稿.jpg; Image3 武将与主簿锚图_v1.jpg; Image4 小沛自宅.jpg. Each scene backdrop only where applicable; never copy whole cast.",
+      "asset_ids": [
+        "xiahou",
+        "letter",
+        "xiaopei",
+        "zhubo",
+        "liubei"
+      ],
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/曹夏郭纪锚图_红袍定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/武将与主簿锚图_v1.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/小沛自宅.jpg"
+      ],
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第14集/第01页_14-01至14-04_v1.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-3a663f75-f8a1-4665-a023-e229b80fa161.jpg"
+    },
+    {
+      "episode": 14,
+      "title": "这一次，谁是棋子？",
+      "page": 2,
+      "first": 5,
+      "last": 8,
+      "version": 1,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: illustration-story. Asset type: GAME-FAITHFUL final color storyboard.\nStyle: match final character reference sheets EXACTLY, fine Chinese2D drawing, crisp linework and delicate material grain, warm wood/gray-violet shadows, cinematic natural illumination, no live action/3D/watercolor or coarse pixel blocks.\nMain reference sheet: upper-left Liu Bei adult mustache/short beard, purple-black layered attire and tied crown; upper-right Mi Zhu mature mid30s thin mustache/chin beard, high black ribbed crown white-gray/blue-teal robe; lower-left Cao Bao young clean-shaven red-haired military man with proud cool eyes and smug faint smile, black-gold armor/teal scarf; lower-right Chen Deng hatless brown hair beige/sage/plum.\nSupporting reference sheet: upper-left middle-age Cao Cao40s, squarer mature face thicker mustache/longer tapered beard, layered deep CRIMSON RED OFFICIAL ROBES/crown; upper-right Xiahou Dun broad warrior face both eyes visible, teal/dark armor/gold shoulders; lower-left Guo Jia young male scholar navy-purple/gold robe/feather fan; lower-right Ji Ling older long-bearded red helmet/red cape/dark armor.\nMartial reference sheet if supplied: upper-left Lu Bu silver-gray armor/red edges/high tied dark crown; upper-right Guan Yu green head cloth/robe long black beard; lower-left Zhang Fei brown rough hair gray armor/red cloth; lower-right older chief clerk black official hat, cream-white/blue collar short beard.\nUse ONLY actors required in the specific shot. References not cast invitations. Each frame ONE principal action, separate scenes/light as specified, credible hands/props/perspective. No text/labels/shotIDs/dialogue/captions/UI/watermark. All paper and flag name areas BLANK for correct post-typesetting. Never add battles/deaths/gore/new conspiracies/actors. Exact original action and sequence, no real-game CTA imitation.\nLayout: tall portrait9:16 sheet EXACTLY4 equal portrait9:16 frames2x2, thin charcoal gutters, top-left/right thenbottom-left/right.\nEP14 PAGE2\nXiahou ordinary sealed letter, no emperor. Horse legs07 no new chase.08-12 DAWN planning.13-16 local citydefense and CaoFLAG reinforcement, no duel.17-19 AFTER one-and-half-year timejump DAY Xiapi; bound LuBu lowershead, no execution shown.20-21 AFTER severalyears Xudu; sameLiu face, darkpurple robe, folded northletter, no prisonbars/manacles. Gifted old sword not returned.\nTOP LEFT plannedID14-05(doNOTprint): location=小沛府邸·日;camera=刘备近景;VISIBLE ACTION=刘备看完密信，垂下手。;emotion context ONLY,DO NOT typeset=刘备（内心）：无论助曹还是投袁，终究只是棋子。;required asset actors=liubei,letter\nTOP RIGHT plannedID14-06(doNOTprint): location=小沛府邸·日;camera=眼部特写;VISIBLE ACTION=刘备抬起眼。;emotion context ONLY,DO NOT typeset=刘备（内心）：汉室复兴，只能由我自己完成。;required asset actors=liubei\nBOTTOM LEFT plannedID14-07(doNOTprint): location=截马现场·夜;camera=马蹄局部;VISIBLE ACTION=一队战马沿路离开原驻地。;emotion context ONLY,DO NOT typeset=silent;required asset actors=horse,battle\nBOTTOM RIGHT plannedID14-08(doNOTprint): location=小沛府邸·黎明;camera=主簿近景;VISIBLE ACTION=主簿急步停在刘备面前。;emotion context ONLY,DO NOT typeset=主簿：战马已截，吕布怒攻小沛，距城十里！;required asset actors=zhubo,xiaopei\nREFERENCE ROLES in exact order: Image1 统一角色锚图_定稿.jpg; Image2 武将与主簿锚图_v1.jpg; Image3 小沛自宅.jpg; Image4 马儿.jpg. Each scene backdrop only where applicable; never copy whole cast.",
+      "asset_ids": [
+        "liubei",
+        "letter",
+        "horse",
+        "battle",
+        "zhubo",
+        "xiaopei"
+      ],
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/武将与主簿锚图_v1.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/小沛自宅.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/人物/马儿.jpg"
+      ],
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第14集/第02页_14-05至14-08_v1.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-4c791191-4278-4ed9-9ddf-b0c83df4c8c8.jpg"
+    },
+    {
+      "episode": 14,
+      "title": "这一次，谁是棋子？",
+      "page": 3,
+      "first": 9,
+      "last": 12,
+      "version": 1,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: illustration-story. Asset type: GAME-FAITHFUL final color storyboard.\nStyle: match final character reference sheets EXACTLY, fine Chinese2D drawing, crisp linework and delicate material grain, warm wood/gray-violet shadows, cinematic natural illumination, no live action/3D/watercolor or coarse pixel blocks.\nMain reference sheet: upper-left Liu Bei adult mustache/short beard, purple-black layered attire and tied crown; upper-right Mi Zhu mature mid30s thin mustache/chin beard, high black ribbed crown white-gray/blue-teal robe; lower-left Cao Bao young clean-shaven red-haired military man with proud cool eyes and smug faint smile, black-gold armor/teal scarf; lower-right Chen Deng hatless brown hair beige/sage/plum.\nSupporting reference sheet: upper-left middle-age Cao Cao40s, squarer mature face thicker mustache/longer tapered beard, layered deep CRIMSON RED OFFICIAL ROBES/crown; upper-right Xiahou Dun broad warrior face both eyes visible, teal/dark armor/gold shoulders; lower-left Guo Jia young male scholar navy-purple/gold robe/feather fan; lower-right Ji Ling older long-bearded red helmet/red cape/dark armor.\nMartial reference sheet if supplied: upper-left Lu Bu silver-gray armor/red edges/high tied dark crown; upper-right Guan Yu green head cloth/robe long black beard; lower-left Zhang Fei brown rough hair gray armor/red cloth; lower-right older chief clerk black official hat, cream-white/blue collar short beard.\nUse ONLY actors required in the specific shot. References not cast invitations. Each frame ONE principal action, separate scenes/light as specified, credible hands/props/perspective. No text/labels/shotIDs/dialogue/captions/UI/watermark. All paper and flag name areas BLANK for correct post-typesetting. Never add battles/deaths/gore/new conspiracies/actors. Exact original action and sequence, no real-game CTA imitation.\nLayout: tall portrait9:16 sheet EXACTLY4 equal portrait9:16 frames2x2, thin charcoal gutters, top-left/right thenbottom-left/right.\nEP14 PAGE3\nXiahou ordinary sealed letter, no emperor. Horse legs07 no new chase.08-12 DAWN planning.13-16 local citydefense and CaoFLAG reinforcement, no duel.17-19 AFTER one-and-half-year timejump DAY Xiapi; bound LuBu lowershead, no execution shown.20-21 AFTER severalyears Xudu; sameLiu face, darkpurple robe, folded northletter, no prisonbars/manacles. Gifted old sword not returned.\nTOP LEFT plannedID14-09(doNOTprint): location=小沛府邸·黎明;camera=刘备中近景;VISIBLE ACTION=刘备看向夏侯惇。;emotion context ONLY,DO NOT typeset=刘备：抢马出于曹公之意，如今又如何？;required asset actors=liubei,xiahou\nTOP RIGHT plannedID14-10(doNOTprint): location=小沛府邸·黎明;camera=夏侯惇近景;VISIBLE ACTION=夏侯惇摊开城防简图。;emotion context ONLY,DO NOT typeset=夏侯惇：夺马是引他出城，孤立其军。;required asset actors=xiahou,letter\nBOTTOM LEFT plannedID14-11(doNOTprint): location=小沛府邸·黎明;camera=双人中景;VISIBLE ACTION=夏侯惇用指节停在城外方向。;emotion context ONLY,DO NOT typeset=夏侯惇：吕布忌惮使君，报复不过幌子。;required asset actors=xiahou,liubei\nBOTTOM RIGHT plannedID14-12(doNOTprint): location=小沛府邸·黎明;camera=夏侯惇近景;VISIBLE ACTION=夏侯惇收回手。;emotion context ONLY,DO NOT typeset=夏侯惇：守住小沛，家主援军不日便至。;required asset actors=xiahou\nREFERENCE ROLES in exact order: Image1 统一角色锚图_定稿.jpg; Image2 曹夏郭纪锚图_红袍定稿.jpg; Image3 小沛自宅.jpg. Each scene backdrop only where applicable; never copy whole cast.",
+      "asset_ids": [
+        "liubei",
+        "xiahou",
+        "letter"
+      ],
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/曹夏郭纪锚图_红袍定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/小沛自宅.jpg"
+      ],
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第14集/第03页_14-09至14-12_v1.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-a275563b-7630-45d0-a521-e145be2384e1.jpg"
+    },
+    {
+      "episode": 14,
+      "title": "这一次，谁是棋子？",
+      "page": 4,
+      "first": 13,
+      "last": 16,
+      "version": 1,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: illustration-story. Asset type: GAME-FAITHFUL final color storyboard.\nStyle: match final character reference sheets EXACTLY, fine Chinese2D drawing, crisp linework and delicate material grain, warm wood/gray-violet shadows, cinematic natural illumination, no live action/3D/watercolor or coarse pixel blocks.\nMain reference sheet: upper-left Liu Bei adult mustache/short beard, purple-black layered attire and tied crown; upper-right Mi Zhu mature mid30s thin mustache/chin beard, high black ribbed crown white-gray/blue-teal robe; lower-left Cao Bao young clean-shaven red-haired military man with proud cool eyes and smug faint smile, black-gold armor/teal scarf; lower-right Chen Deng hatless brown hair beige/sage/plum.\nSupporting reference sheet: upper-left middle-age Cao Cao40s, squarer mature face thicker mustache/longer tapered beard, layered deep CRIMSON RED OFFICIAL ROBES/crown; upper-right Xiahou Dun broad warrior face both eyes visible, teal/dark armor/gold shoulders; lower-left Guo Jia young male scholar navy-purple/gold robe/feather fan; lower-right Ji Ling older long-bearded red helmet/red cape/dark armor.\nMartial reference sheet if supplied: upper-left Lu Bu silver-gray armor/red edges/high tied dark crown; upper-right Guan Yu green head cloth/robe long black beard; lower-left Zhang Fei brown rough hair gray armor/red cloth; lower-right older chief clerk black official hat, cream-white/blue collar short beard.\nUse ONLY actors required in the specific shot. References not cast invitations. Each frame ONE principal action, separate scenes/light as specified, credible hands/props/perspective. No text/labels/shotIDs/dialogue/captions/UI/watermark. All paper and flag name areas BLANK for correct post-typesetting. Never add battles/deaths/gore/new conspiracies/actors. Exact original action and sequence, no real-game CTA imitation.\nLayout: tall portrait9:16 sheet EXACTLY4 equal portrait9:16 frames2x2, thin charcoal gutters, top-left/right thenbottom-left/right.\nEP14 PAGE4\nXiahou ordinary sealed letter, no emperor. Horse legs07 no new chase.08-12 DAWN planning.13-16 local citydefense and CaoFLAG reinforcement, no duel.17-19 AFTER one-and-half-year timejump DAY Xiapi; bound LuBu lowershead, no execution shown.20-21 AFTER severalyears Xudu; sameLiu face, darkpurple robe, folded northletter, no prisonbars/manacles. Gifted old sword not returned.\nTOP LEFT plannedID14-13(doNOTprint): location=小沛城头·日;camera=城墙局部远景;VISIBLE ACTION=守兵把城门横栓推进槽内。;emotion context ONLY,DO NOT typeset=silent;required asset actors=city,battle\nTOP RIGHT plannedID14-14(doNOTprint): location=小沛城头·暮;camera=刘备近景;VISIBLE ACTION=刘备扶着城垛喘息。;emotion context ONLY,DO NOT typeset=silent;required asset actors=liubei,city\nBOTTOM LEFT plannedID14-15(doNOTprint): location=小沛城外·暮;camera=曹字旗近景;VISIBLE ACTION=曹字旗从画面下沿升入视野。;emotion context ONLY,DO NOT typeset=silent;required asset actors=battle\nBOTTOM RIGHT plannedID14-16(doNOTprint): location=小沛城头·暮;camera=刘备侧面近景;VISIBLE ACTION=刘备望向援军来路。;emotion context ONLY,DO NOT typeset=刘备（旁白）：曹操终未食言。援军抵达，我得以撤出小沛。;required asset actors=liubei,battle\nREFERENCE ROLES in exact order: Image1 统一角色锚图_定稿.jpg; Image2 小沛城池.jpg. Each scene backdrop only where applicable; never copy whole cast.",
+      "asset_ids": [
+        "city",
+        "battle",
+        "liubei"
+      ],
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/人物/小沛城池.jpg"
+      ],
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第14集/第04页_14-13至14-16_v1.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-7d39ff88-03e7-43e6-81b5-ae4f4bd505fa.jpg"
+    },
+    {
+      "episode": 14,
+      "title": "这一次，谁是棋子？",
+      "page": 5,
+      "first": 17,
+      "last": 20,
+      "version": 1,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: illustration-story. Asset type: GAME-FAITHFUL final color storyboard.\nStyle: match final character reference sheets EXACTLY, fine Chinese2D drawing, crisp linework and delicate material grain, warm wood/gray-violet shadows, cinematic natural illumination, no live action/3D/watercolor or coarse pixel blocks.\nMain reference sheet: upper-left Liu Bei adult mustache/short beard, purple-black layered attire and tied crown; upper-right Mi Zhu mature mid30s thin mustache/chin beard, high black ribbed crown white-gray/blue-teal robe; lower-left Cao Bao young clean-shaven red-haired military man with proud cool eyes and smug faint smile, black-gold armor/teal scarf; lower-right Chen Deng hatless brown hair beige/sage/plum.\nSupporting reference sheet: upper-left middle-age Cao Cao40s, squarer mature face thicker mustache/longer tapered beard, layered deep CRIMSON RED OFFICIAL ROBES/crown; upper-right Xiahou Dun broad warrior face both eyes visible, teal/dark armor/gold shoulders; lower-left Guo Jia young male scholar navy-purple/gold robe/feather fan; lower-right Ji Ling older long-bearded red helmet/red cape/dark armor.\nMartial reference sheet if supplied: upper-left Lu Bu silver-gray armor/red edges/high tied dark crown; upper-right Guan Yu green head cloth/robe long black beard; lower-left Zhang Fei brown rough hair gray armor/red cloth; lower-right older chief clerk black official hat, cream-white/blue collar short beard.\nUse ONLY actors required in the specific shot. References not cast invitations. Each frame ONE principal action, separate scenes/light as specified, credible hands/props/perspective. No text/labels/shotIDs/dialogue/captions/UI/watermark. All paper and flag name areas BLANK for correct post-typesetting. Never add battles/deaths/gore/new conspiracies/actors. Exact original action and sequence, no real-game CTA imitation.\nLayout: tall portrait9:16 sheet EXACTLY4 equal portrait9:16 frames2x2, thin charcoal gutters, top-left/right thenbottom-left/right.\nEP14 PAGE5\nXiahou ordinary sealed letter, no emperor. Horse legs07 no new chase.08-12 DAWN planning.13-16 local citydefense and CaoFLAG reinforcement, no duel.17-19 AFTER one-and-half-year timejump DAY Xiapi; bound LuBu lowershead, no execution shown.20-21 AFTER severalyears Xudu; sameLiu face, darkpurple robe, folded northletter, no prisonbars/manacles. Gifted old sword not returned.\nTOP LEFT plannedID14-17(doNOTprint): location=下邳城门·日;camera=城门局部;VISIBLE ACTION=城门缓缓打开。;emotion context ONLY,DO NOT typeset=silent;required asset actors=battle\nTOP RIGHT plannedID14-18(doNOTprint): location=下邳城门·日;camera=战旗远景;VISIBLE ACTION=两面曹刘军旗在城墙上立稳。;emotion context ONLY,DO NOT typeset=刘备（旁白）：一年半苦战，终破下邳。;required asset actors=battle\nBOTTOM LEFT plannedID14-19(doNOTprint): location=下邳城内·日;camera=吕布中近景;VISIBLE ACTION=吕布被缚，缓缓低下头。;emotion context ONLY,DO NOT typeset=刘备（旁白）：吕布乞命，我没有放过他。;required asset actors=lvbu,battle\nBOTTOM RIGHT plannedID14-20(doNOTprint): location=许都寓所·日;camera=书案近景;VISIBLE ACTION=刘备将写好的书信折起。;emotion context ONLY,DO NOT typeset=刘备（旁白）：其后数载，我身在许都，心却暗通河北。;required asset actors=liubei2,letter\nREFERENCE ROLES in exact order: Image1 统一角色锚图_定稿.jpg; Image2 武将与主簿锚图_v1.jpg; Image3 小沛城池.jpg; Image4 宅邸亮.jpg. Each scene backdrop only where applicable; never copy whole cast.",
+      "asset_ids": [
+        "battle",
+        "lvbu",
+        "liubei2",
+        "letter"
+      ],
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/武将与主簿锚图_v1.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/人物/小沛城池.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/宅邸亮.jpg"
+      ],
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第14集/第05页_14-17至14-20_v1.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-f8c5052d-381d-48df-b04a-908adc6d0312.jpg"
+    },
+    {
+      "episode": 14,
+      "title": "这一次，谁是棋子？",
+      "page": 6,
+      "first": 21,
+      "last": 21,
+      "version": 2,
+      "generator": "内置 ImageGen",
+      "prompt": "Use case: illustration-story. Asset type: GAME-FAITHFUL final color storyboard.\nStyle: match final character reference sheets EXACTLY, fine Chinese2D drawing, crisp linework and delicate material grain, warm wood/gray-violet shadows, cinematic natural illumination, no live action/3D/watercolor or coarse pixel blocks.\nMain reference sheet: upper-left Liu Bei adult mustache/short beard, purple-black layered attire and tied crown; upper-right Mi Zhu mature mid30s thin mustache/chin beard, high black ribbed crown white-gray/blue-teal robe; lower-left Cao Bao young clean-shaven red-haired military man with proud cool eyes and smug faint smile, black-gold armor/teal scarf; lower-right Chen Deng hatless brown hair beige/sage/plum.\nSupporting reference sheet: upper-left middle-age Cao Cao40s, squarer mature face thicker mustache/longer tapered beard, layered deep CRIMSON RED OFFICIAL ROBES/crown; upper-right Xiahou Dun broad warrior face both eyes visible, teal/dark armor/gold shoulders; lower-left Guo Jia young male scholar navy-purple/gold robe/feather fan; lower-right Ji Ling older long-bearded red helmet/red cape/dark armor.\nMartial reference sheet if supplied: upper-left Lu Bu silver-gray armor/red edges/high tied dark crown; upper-right Guan Yu green head cloth/robe long black beard; lower-left Zhang Fei brown rough hair gray armor/red cloth; lower-right older chief clerk black official hat, cream-white/blue collar short beard.\nUse ONLY actors required in the specific shot. References not cast invitations. Each frame ONE principal action, separate scenes/light as specified, credible hands/props/perspective. No text/labels/shotIDs/dialogue/captions/UI/watermark. All paper and flag name areas BLANK for correct post-typesetting. Never add battles/deaths/gore/new conspiracies/actors. Exact original action and sequence, no real-game CTA imitation.\nLayout: SINGLE portrait9:16 shot, no collage/inset/otherframe.\nEP14 PAGE6\nXiahou ordinary sealed letter, no emperor. Horse legs07 no new chase.08-12 DAWN planning.13-16 local citydefense and CaoFLAG reinforcement, no duel.17-19 AFTER one-and-half-year timejump DAY Xiapi; bound LuBu lowershead, no execution shown.20-21 AFTER severalyears Xudu; sameLiu face, darkpurple robe, folded northletter, no prisonbars/manacles. Gifted old sword not returned.\nSINGLE FRAME plannedID14-21(doNOTprint): location=许都寓所·日;camera=门框中景;VISIBLE ACTION=刘备停在内室门前。;emotion context ONLY,DO NOT typeset=刘备（旁白）：这礼遇，实是软禁。;required asset actors=liubei2\nREFERENCE ROLES in exact order: Image1 统一角色锚图_定稿.jpg; Image2 宅邸亮.jpg. Each scene backdrop only where applicable; never copy whole cast.",
+      "asset_ids": [
+        "liubei2"
+      ],
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/宅邸亮.jpg"
+      ],
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第14集/第06页_14-21至14-21_v2.jpg",
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13137-d0ca-7dd0-813e-afbecf47c217/exec-4d1158c8-bd06-4c4f-bff7-ae2aeb516c5a.jpg",
+      "final_edit": {
+        "prompt": "Use case: precise-object-edit. Image1 is ONE portrait14-21. REMOVE ONLY the black/gold sword hilt/scabbard hanging from Liu Bei's waist on viewer-right. Restore existing waistbelt/robe; this is an already gifted OLD sword and no new sword needs showing here. Keep face, pose, hands, door, background and light unchanged. Preserve exact original illustration rendering, anatomy except specified hand, grid/frames, identities and all unmentioned details. No new text/actor/event.",
+        "referenced_image_paths": [
+          "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第14集/第06页_14-21至14-21_v1.jpg"
+        ]
+      }
+    }
+  ]
+}

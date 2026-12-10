@@ -1,0 +1,91 @@
+{
+  "episode": 4,
+  "title": "粮到了，谁能吃？",
+  "date": "2026-10-13",
+  "scope": "04-01至04-20共20个剧情镜头；实机CTA不生成",
+  "sheets": [
+    {
+      "page": 1,
+      "first": "04-01",
+      "last": "04-04",
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第04集/第01页_04-01至04-04_v2.jpg",
+      "version": 2,
+      "prompt": "Use case: precise-object-edit. Edit the provided FOUR-frame storyboard sheet. CHANGE ONLY TOP-RIGHT frame04-02: remove its two stacked mini-scenes and replace with ONE continuous portrait camera composition, blank arrival ledger large in foreground on wooden table, modest beige grain sacks beyond, ONE wooden cart wheel softly visible through courtyard door in distance. Keep SAME refined Chinese2D animation detail, daylight, palette, original sheet dimensions and black2x2 gutters. PRESERVE TOP-LEFT Mi Zhu, BOTTOM-LEFT Chen Deng and BOTTOM-RIGHT Liu Bei allocation frame PIXEL-FOR-PIXEL. No extra horizontal dividing line, no split warehouse/cart shot, no text, no fifth frame. The TOP-RIGHT must be a ledger-and-cart depth composition, not a montage.",
+      "generator": "内置 ImageGen",
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第04集/第01页_04-01至04-04_v1.jpg"
+      ],
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13414-1d9a-7322-bccf-35c87d11a1a3/exec-168d7185-675f-40fb-a544-79548e75d191.jpg",
+      "width": 941,
+      "height": 1672,
+      "visual_review": "已逐页检视；局部角色/场景/画格修订已选用记录所指最终版本"
+    },
+    {
+      "page": 2,
+      "first": "04-05",
+      "last": "04-08",
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第04集/第02页_04-05至04-08_v2.jpg",
+      "version": 2,
+      "prompt": "Use case: precise-object-edit. Edit image1 FOUR-frame2x2 storyboard. CHANGE ONLY TOP-RIGHT04-06: remove the THREE diagonal stacked mini-panels. Fill its entire portrait rectangle with ONE uninterrupted camera view of an ordinary wood grain handoff table/threshold. Modest small cloth grain sacks on the same tabletop, a merchant blue sleeve hand, a gentry green wide sleeve hand, and a military leather/bracer sleeve hand each receiving at this same table; believable hands and organized relief, no grabbing fight, no faces needed. This is ONE continuous physical scene for three relief channels, not three separate moments or insets. NO lines across the frame, no diagonal dividers, no split views, no insert crops. PRESERVE TOP-LEFT Liu Bei/Mi Zhu/Chen Deng allocation, BOTTOM-LEFT new delivery, BOTTOM-RIGHT private Mi Zhu/Chen Deng discussion PIXEL-FOR-PIXEL. Keep sheet dimensions, black main2x2 gutters, warm detailed2D animation. No text or fifth frame.",
+      "generator": "内置 ImageGen",
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第04集/第02页_04-05至04-08_v1.jpg"
+      ],
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13414-1d9a-7322-bccf-35c87d11a1a3/exec-af861421-2751-489b-800e-3701915abcb8.jpg",
+      "width": 941,
+      "height": 1672,
+      "visual_review": "已逐页检视；局部角色/场景/画格修订已选用记录所指最终版本"
+    },
+    {
+      "page": 3,
+      "first": "04-09",
+      "last": "04-12",
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第04集/第03页_04-09至04-12_v1.jpg",
+      "version": 1,
+      "prompt": "Use case: illustration-story. Production-quality cinematic storyboard for Chinese Three Kingdoms short drama. Draw refined Chinese 2D animation art EXACTLY matching the supplied finalized character anchor: confident clean detailed linework, rich fabric and armor textures, warm-cool painterly lighting, realistic anatomy, coherent perspective. NO PIXEL ART, no live action, no photorealism, no 3D. Image1 is ONLY the character and rendering anchor; do not copy its four portrait poses or interior into unrelated scenes.\nIdentity lock: anchor upper-left Liu Bei: adult man purple-black layered ornate armor, tied black topknot and gold small crown, narrow mustache and short chin beard, sharp concerned brows. Upper-right Mi Zhu: mature adult about35, narrow mustache and short pointed chin beard, slightly mature cheek/eye planes, tall BLACK ribbed official crown, cream-white wide robes with blue-teal crossed inner layers and gold-buckled dark belt. Never a clean-shaven boy. Lower-left Cao Bao: young adult MALE martial general, auburn-red long high tied hair with turquoise jewel, clean-shaven, teal neck scarf, black-gold layered armor. Narrow haughty eyes, slightly lifted chin, self-assured disdainful half-smile; no grizzled thick beard, no adolescent girl. Lower-right Chen Deng: hatless tied brown hair, young adult man clean-shaven, sage-gray collar, beige outer robe with plum sash. Not Mi Zhu, not the chief clerk.\nOnly draw the actors specified in each frame. Props have credible scale and grip. Letters, memorial tablet and ledger areas are BLANK/FAINTLY RULED for later exact typesetting; no generated dialogue, labels, logos, watermark, fake UI or pseudo-Chinese. Shot IDs below identify external index and are NOT drawn. Never copy reference-sheet frames; each panel illustrates its specified moment.\nLayout: precisely FOUR equal portrait9:16 frames arranged2x2, narrow plain black gutters, overall portrait9:16. Read top-left, top-right, bottom-left, bottom-right. No extra sub-panels or inset panels. Each frame has one main action and clean cinematic composition.\nDaytime Xu mansion for allocation, quiet side room for private argument. 04-08 THROUGH04-14 ONLY Mi Zhu and Chen Deng, Liu Bei ABSENT until stops OUTSIDE corridor in04-15. 04-16 is LATER DAY public third-delivery report, changed daylight and formal restored manners. Deputy seat04-13 is modest empty civil official chair, not throne. Three allocation channels in blank ruled ledger, no amounts or exact ratios. Five/eight/twelve are BATCHES for later text, never amounts/vehicle counts. Rice/husks04-12 are rhetoric only: TWO SEPARATE small sample dishes with blurred Mi Zhu explaining, no mixing/switching or real fraud. NO actual grain theft, hidden loot, spy face, sedition meeting or proven corruption. Final20 Liu central, Mi and Chen opposite sides, each distinct, exactly3 closed relief registers on table.\nEpisode4 Page3.\nTOP LEFT (04-09): scene 第二轮与裂痕; 陈登把士赈册挪至中央，挡住糜竺手前的商赈栏；动作小，分歧已经可见。 Context for expression only, NOT lettering: 陈登：交给世家大族，才知百姓该得多少。\nTOP RIGHT (04-10): scene 第二轮与裂痕; 糜竺看向被移来的士赈册，话音第一次冷下来；不要插“士家偷粮”的真实画面，原作此处是他的指控。 Context for expression only, NOT lettering: 糜竺：粮装进士家腰包，公平从何说起？\nBOTTOM LEFT (04-11): scene 第二轮与裂痕; 陈登不避糜竺的目光，指尖稳稳压在士赈册上，说出世家与民心的绑定。 Context for expression only, NOT lettering: 陈登：世家掌着民心，徐州不能再乱。\nBOTTOM RIGHT (04-12): scene 第二轮与裂痕; 案上米粒近景叠成糠的颗粒示意，随即回糜竺。此为他主张的画面意象，不拍成已经实行的换粮事件。 Context for expression only, NOT lettering: 糜竺：哪怕米换成糠，量多，也能救更多人。\n\nAdditional reference roles: final main anchor fixes actors; any supplemental character anchor fixes ONLY named actors needed; original game architecture fixes location geometry/color but must be translated into anchor\\u2019s refined 2D art, NEVER copied as pixels.",
+      "generator": "内置 ImageGen",
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/宅邸亮.jpg"
+      ],
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13414-1d9a-7322-bccf-35c87d11a1a3/exec-ac6cac50-4328-425b-bf18-1bbc1badedb2.jpg",
+      "width": 941,
+      "height": 1672,
+      "visual_review": "已逐页检视；局部角色/场景/画格修订已选用记录所指最终版本"
+    },
+    {
+      "page": 4,
+      "first": "04-13",
+      "last": "04-16",
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第04集/第04页_04-13至04-16_v1.jpg",
+      "version": 1,
+      "prompt": "Use case: illustration-story. Production-quality cinematic storyboard for Chinese Three Kingdoms short drama. Draw refined Chinese 2D animation art EXACTLY matching the supplied finalized character anchor: confident clean detailed linework, rich fabric and armor textures, warm-cool painterly lighting, realistic anatomy, coherent perspective. NO PIXEL ART, no live action, no photorealism, no 3D. Image1 is ONLY the character and rendering anchor; do not copy its four portrait poses or interior into unrelated scenes.\nIdentity lock: anchor upper-left Liu Bei: adult man purple-black layered ornate armor, tied black topknot and gold small crown, narrow mustache and short chin beard, sharp concerned brows. Upper-right Mi Zhu: mature adult about35, narrow mustache and short pointed chin beard, slightly mature cheek/eye planes, tall BLACK ribbed official crown, cream-white wide robes with blue-teal crossed inner layers and gold-buckled dark belt. Never a clean-shaven boy. Lower-left Cao Bao: young adult MALE martial general, auburn-red long high tied hair with turquoise jewel, clean-shaven, teal neck scarf, black-gold layered armor. Narrow haughty eyes, slightly lifted chin, self-assured disdainful half-smile; no grizzled thick beard, no adolescent girl. Lower-right Chen Deng: hatless tied brown hair, young adult man clean-shaven, sage-gray collar, beige outer robe with plum sash. Not Mi Zhu, not the chief clerk.\nOnly draw the actors specified in each frame. Props have credible scale and grip. Letters, memorial tablet and ledger areas are BLANK/FAINTLY RULED for later exact typesetting; no generated dialogue, labels, logos, watermark, fake UI or pseudo-Chinese. Shot IDs below identify external index and are NOT drawn. Never copy reference-sheet frames; each panel illustrates its specified moment.\nLayout: precisely FOUR equal portrait9:16 frames arranged2x2, narrow plain black gutters, overall portrait9:16. Read top-left, top-right, bottom-left, bottom-right. No extra sub-panels or inset panels. Each frame has one main action and clean cinematic composition.\nDaytime Xu mansion for allocation, quiet side room for private argument. 04-08 THROUGH04-14 ONLY Mi Zhu and Chen Deng, Liu Bei ABSENT until stops OUTSIDE corridor in04-15. 04-16 is LATER DAY public third-delivery report, changed daylight and formal restored manners. Deputy seat04-13 is modest empty civil official chair, not throne. Three allocation channels in blank ruled ledger, no amounts or exact ratios. Five/eight/twelve are BATCHES for later text, never amounts/vehicle counts. Rice/husks04-12 are rhetoric only: TWO SEPARATE small sample dishes with blurred Mi Zhu explaining, no mixing/switching or real fraud. NO actual grain theft, hidden loot, spy face, sedition meeting or proven corruption. Final20 Liu central, Mi and Chen opposite sides, each distinct, exactly3 closed relief registers on table.\nEpisode4 Page4.\nTOP LEFT (04-13): scene 第二轮与裂痕; 陈登慢慢收回手，说话时看糜竺，也看一眼案侧别驾的位置。名义上的同僚谈话露出权位威胁。 Context for expression only, NOT lettering: 陈登：没士族支持，你这别驾还能坐多久？\nTOP RIGHT (04-14): scene 第二轮与裂痕; 糜竺的手离开文书，杯子没有拿起来；他不笑，眼里是位置被挑战后的冷意。 Context for expression only, NOT lettering: 糜竺：原来，你们要拉我下去。\nBOTTOM LEFT (04-15): scene 第二轮与裂痕; 刘备经过廊下，听见偏室争执停住。门内两人的声息收为含混背景，不新增可辨台词。 Context for expression only, NOT lettering: \nBOTTOM RIGHT (04-16): scene 末轮与未平; 第三轮粮到。糜竺在公开公事场合恢复礼节，呈上最后一页；切勿画作两人刚刚吵架的同一时刻。 Context for expression only, NOT lettering: 糜竺：末番粮草，已全部运抵。\n\nAdditional reference roles: final main anchor fixes actors; any supplemental character anchor fixes ONLY named actors needed; original game architecture fixes location geometry/color but must be translated into anchor’s refined 2D art, NEVER copied as pixels.\nEXACT ACTOR CONSTRAINT: Cao Bao NEVER appears anywhere on THIS page; no red-haired or armored general except purple-armored Liu Bei in the specifically permitted frames. Mi Zhu and Chen Deng ONLY, with Liu Bei only public scenes/corridor. Frame04-05 and04-18 and04-20 have EXACTLY Liu Bei (purple black, mustache), Mi Zhu (tall black crown, white-blue, beard35), Chen Deng (BROWN tied hair, HATLESS clean-shaven, beige/sage/plum); no other face. Frame04-08,04-13,04-14 exclude Liu Bei. Frame04-19 Mi Zhu alone. No montage subframes. Frame04-17 blank ledger confirmation one continuous image.",
+      "generator": "内置 ImageGen",
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/宅邸亮.jpg"
+      ],
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13414-1d9a-7322-bccf-35c87d11a1a3/exec-f237259f-8ac0-41c5-a942-36519f7d3263.jpg",
+      "width": 941,
+      "height": 1672,
+      "visual_review": "已逐页检视；局部角色/场景/画格修订已选用记录所指最终版本"
+    },
+    {
+      "page": 5,
+      "first": "04-17",
+      "last": "04-20",
+      "path": "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/第04集/第05页_04-17至04-20_v1.jpg",
+      "version": 1,
+      "prompt": "Use case: illustration-story. Production-quality cinematic storyboard for Chinese Three Kingdoms short drama. Draw refined Chinese 2D animation art EXACTLY matching the supplied finalized character anchor: confident clean detailed linework, rich fabric and armor textures, warm-cool painterly lighting, realistic anatomy, coherent perspective. NO PIXEL ART, no live action, no photorealism, no 3D. Image1 is ONLY the character and rendering anchor; do not copy its four portrait poses or interior into unrelated scenes.\nIdentity lock: anchor upper-left Liu Bei: adult man purple-black layered ornate armor, tied black topknot and gold small crown, narrow mustache and short chin beard, sharp concerned brows. Upper-right Mi Zhu: mature adult about35, narrow mustache and short pointed chin beard, slightly mature cheek/eye planes, tall BLACK ribbed official crown, cream-white wide robes with blue-teal crossed inner layers and gold-buckled dark belt. Never a clean-shaven boy. Lower-left Cao Bao: young adult MALE martial general, auburn-red long high tied hair with turquoise jewel, clean-shaven, teal neck scarf, black-gold layered armor. Narrow haughty eyes, slightly lifted chin, self-assured disdainful half-smile; no grizzled thick beard, no adolescent girl. Lower-right Chen Deng: hatless tied brown hair, young adult man clean-shaven, sage-gray collar, beige outer robe with plum sash. Not Mi Zhu, not the chief clerk.\nOnly draw the actors specified in each frame. Props have credible scale and grip. Letters, memorial tablet and ledger areas are BLANK/FAINTLY RULED for later exact typesetting; no generated dialogue, labels, logos, watermark, fake UI or pseudo-Chinese. Shot IDs below identify external index and are NOT drawn. Never copy reference-sheet frames; each panel illustrates its specified moment.\nLayout: precisely FOUR equal portrait9:16 frames arranged2x2, narrow plain black gutters, overall portrait9:16. Read top-left, top-right, bottom-left, bottom-right. No extra sub-panels or inset panels. Each frame has one main action and clean cinematic composition.\nDaytime Xu mansion for allocation, quiet side room for private argument. 04-08 THROUGH04-14 ONLY Mi Zhu and Chen Deng, Liu Bei ABSENT until stops OUTSIDE corridor in04-15. 04-16 is LATER DAY public third-delivery report, changed daylight and formal restored manners. Deputy seat04-13 is modest empty civil official chair, not throne. Three allocation channels in blank ruled ledger, no amounts or exact ratios. Five/eight/twelve are BATCHES for later text, never amounts/vehicle counts. Rice/husks04-12 are rhetoric only: TWO SEPARATE small sample dishes with blurred Mi Zhu explaining, no mixing/switching or real fraud. NO actual grain theft, hidden loot, spy face, sedition meeting or proven corruption. Final20 Liu central, Mi and Chen opposite sides, each distinct, exactly3 closed relief registers on table.\nEpisode4 Page5.\nTOP LEFT (04-17): scene 末轮与未平; 刘备确认第三轮分配，册尾剩余栏划结；再短切接粮的手，表现粮荒缓解的必要过程，不跳到满城富足。 Context for expression only, NOT lettering: \nTOP RIGHT (04-18): scene 末轮与未平; 刘备看完三本册，将它们合起。说粮荒缓解时略松一口气，提袁术时又看向两人。 Context for expression only, NOT lettering: 刘备：三次赈灾，粮荒缓解。袁术之患，却还在。\nBOTTOM LEFT (04-19): scene 末轮与未平; 糜竺拱手请期，承诺查清袁术在城内的内应；不给此时尚未发现的奸细脸或势力实证。 Context for expression only, NOT lettering: 糜竺：请数日之期，我定查清城中内患。\nBOTTOM RIGHT (04-20): scene 末轮与未平; 刘备立在案后，糜竺与陈登各收一份文书，互不对视。三本赈灾册合着，两人的立场却已经分开。 Context for expression only, NOT lettering: \n\nAdditional reference roles: final main anchor fixes actors; any supplemental character anchor fixes ONLY named actors needed; original game architecture fixes location geometry/color but must be translated into anchor’s refined 2D art, NEVER copied as pixels.\nFrame04-17 is ONE continuous overhead ledger confirmation action ONLY; no small recipient cutaway or inset. Frame04-18 exactly3 thin closed registers.\nEXACT ACTOR CONSTRAINT: Cao Bao NEVER appears anywhere on THIS page; no red-haired or armored general except purple-armored Liu Bei in the specifically permitted frames. Mi Zhu and Chen Deng ONLY, with Liu Bei only public scenes/corridor. Frame04-05 and04-18 and04-20 have EXACTLY Liu Bei (purple black, mustache), Mi Zhu (tall black crown, white-blue, beard35), Chen Deng (BROWN tied hair, HATLESS clean-shaven, beige/sage/plum); no other face. Frame04-08,04-13,04-14 exclude Liu Bei. Frame04-19 Mi Zhu alone. No montage subframes. Frame04-17 blank ledger confirmation one continuous image.",
+      "generator": "内置 ImageGen",
+      "referenced_image_paths": [
+        "/Users/arthurwang/Desktop/threekindom/output/short-drama/storyboards/重绘版/角色定稿/统一角色锚图_定稿.jpg",
+        "/Users/arthurwang/Desktop/threekindom/Asset/城镇建筑/宅邸亮.jpg"
+      ],
+      "original_path": "/Users/arthurwang/.codex/generated_images/01a13414-1d9a-7322-bccf-35c87d11a1a3/exec-731f09b5-a84c-4b61-85f9-5cc50ee3a9e3.jpg",
+      "width": 941,
+      "height": 1672,
+      "visual_review": "已逐页检视；局部角色/场景/画格修订已选用记录所指最终版本"
+    }
+  ]
+}
